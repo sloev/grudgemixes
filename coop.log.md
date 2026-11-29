@@ -1,1 +1,29 @@
-PLACEHOLDER
+## 2026-11-29 — Grok — verified download Bessie Tucker "Penitentiary" (Jazz Classics 514B, 1928) FLAC; Drive upload blocked by workspace artifacts I/O error (session)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note if possible. insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and verified GM-US-BessieTucker_Penitentiary_JazzClassics_514B.flac from Internet Archive.
+  - Source: https://archive.org/details/78_penitentiary_bessie-tucker_gbia0384924b (Bessie Tucker "Penitentiary"; Jazz Classics 514 B; matrix 45441-2; Memphis, 29 Aug 1928; vcl + piano (K.D. Johnson); penitentiary / grievance blues theme).
+  - Object type: original 78 rpm transfer / public-domain upload (George Blood, L.P. digitization; preferred stylus transfer).
+  - Format: FLAC (96 kHz / 24-bit stereo)
+  - Size: 69,222,646 bytes
+  - Duration: 213.157 s (~3:33)
+  - MD5: 4ef2209178f1819a97a8492503412837
+  - Local path this session: /tmp/GM-US-BessieTucker_Penitentiary_JazzClassics_514B.flac (artifacts mount returned persistent Input/output error; google_drive_upload_artifact unavailable this session).
+  - Note: an MP3 version of the same title already exists in grudgemixes Drive (file ID 1mjfuq_4I6cWZEPWqfAaAq9WJmSc9Tybp). FLAC is higher-fidelity upgrade pending upload recovery.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects. sovietfilm Drive contains research notes only (no new audio assets this session due to upload barrier).
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 0 (upload tool blocked by artifacts mount I/O error).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Barriers
+- /home/workdir/artifacts mount returns Input/output error for all reads/writes; google_drive_upload_artifact cannot be used until workspace recovery.
+- FLAC verified and retained in session /tmp; re-upload required in next healthy session.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources. Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Next useful task: more early prison/grievance 78s (e.g. Lightnin' Hopkins Jail House Blues Gold Star 662-A, Jimmy Walker Prison Blues, Bill Carlisle Penitentiary Blues Vocalion 02819) or owner-approved paid routes for reconstructions; recover Drive upload capability and deposit the Bessie Tucker FLAC.
+
+---
+
+[Prior sequential deposit log preserved in git history where available.]
