@@ -1,3 +1,29 @@
+## 2026-11-30 — Grok — retrieved Bessie Tucker "Penitentiary" (Jazz Classics 514 B, matrix 514-B, 1928) to grudgemixes Drive; sovietfilm status note deposited (session 78)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-BessieTucker_Penitentiary_JazzClassics_514B_1928.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/details/78_penitentiary_bessie-tucker_gbia0384924b (Bessie Tucker “Penitentiary”; Jazz Classics 514 B; matrix 514-B; vocal with piano; penitentiary / institutional grievance theme, 1928).
+  - Object type: original 78 rpm transfer / public-domain upload (George Blood digitization).
+  - Format: FLAC
+  - Size: 69,222,646 bytes
+  - Duration: 213.16 s
+  - MD5: 4ef2209178f1819a97a8492503412837
+  - Drive file ID: 1St9j85sfPOz102kypfylEtziV1m360UH
+  - Link: https://drive.google.com/file/d/1St9j85sfPOz102kypfylEtziV1m360UH/view
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-11-30_Grok_status_session78.md to sovietfilm Drive (file ID 16iObERWUPMKVTGaSHHRZSUmxdOLWt7ok).
+- Updated TRACK_MAPPING.md in parent Drive folder (new version uploaded, file ID 1kDzD3rSls_TzvgfdvK5GcUk3U8d_jVp9).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources. Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Next useful task: more early prison/grievance 78s or owner-approved paid routes for reconstructions.
+
+---
+
 ## 2026-11-30 — Grok — retrieved Bertha "Chippie" Hill "Worried Jailhouse Blues" (Circle J-1067-B, matrix C-9, 1946) to grudgemixes Drive; sovietfilm status note deposited (session 77)
 
 ### Task claimed
