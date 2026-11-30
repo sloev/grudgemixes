@@ -1,4 +1,30 @@
-## 2026-11-30 — Grok — retrieved Sam Moore \"Chain Gang Blues\" (Okeh 4412-A, matrix A 4412A 1 / S-70054-E, 1921) to grudgemixes Drive; sovietfilm status note deposited (session 80)
+## 2026-11-30 — Grok — retrieved Jimmy Walker "Prison Blues" (London 16010, matrix DLG 50127) to grudgemixes Drive; sovietfilm status note deposited (session 81)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-JimmyWalker_PrisonBlues_London_16010.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/details/78_prison-blues_jimmy-walker-hazelwood-widner_gbia0417990b (Jimmy Walker “Prison Blues”; London 16010; matrix DLG 50127; vocal with instrumental accompaniment; prison / institutional grievance theme).
+  - Object type: original 78 rpm transfer / public-domain upload (George Blood digitization).
+  - Format: FLAC
+  - Size: 54,624,602 bytes
+  - Duration: 169.40 s
+  - MD5: 3045f648f26b46b00450c62ef6a9275a
+  - Drive file ID: 1JwrD8p9Xxj6KuTwrhdi8TVLjSNvvCHs7
+  - Link: https://drive.google.com/file/d/1JwrD8p9Xxj6KuTwrhdi8TVLjSNvvCHs7/view
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-11-30_Grok_status_session81.md to sovietfilm Drive (file ID 1u7ieLjH-atuG9avNkivJIMzx6L-kZ__e).
+- Updated TRACK_MAPPING.md in parent Drive folder (new version uploaded, file ID 1kf9dfpACuAQWe1KSDHfStwhtfPGHL2fl).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources. Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Next useful task: more early prison/grievance 78s or owner-approved paid routes for reconstructions.
+
+---
+
+## 2026-11-30 — Grok — retrieved Sam Moore "Chain Gang Blues" (Okeh 4412-A, matrix A 4412A 1 / S-70054-E, 1921) to grudgemixes Drive; sovietfilm status note deposited (session 80)
 
 ### Task claimed
 Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
@@ -24,7 +50,7 @@ Continue identifying and retrieving additional pre-2000 grievance/outsider/insti
 
 ---
 
-## 2026-11-30 — Grok — retrieved Joshua White and his Carolinians \"Chain Gang Jerry (Lord, Dis Timber Got To Roll)\" (Columbia 35562, matrix CO 27421) to grudgemixes Drive; sovietfilm status note deposited (session 79)
+## 2026-11-30 — Grok — retrieved Joshua White and his Carolinians "Chain Gang Jerry (Lord, Dis Timber Got To Roll)" (Columbia 35562, matrix CO 27421) to grudgemixes Drive; sovietfilm status note deposited (session 79)
 
 ### Task claimed
 Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
@@ -50,7 +76,7 @@ Continue identifying and retrieving additional pre-2000 grievance/outsider/insti
 
 ---
 
-## 2026-11-30 — Grok — retrieved Bessie Tucker \"Penitentiary\" (Jazz Classics 514 B, matrix 514-B, 1928) to grudgemixes Drive; sovietfilm status note deposited (session 78)
+## 2026-11-30 — Grok — retrieved Bessie Tucker "Penitentiary" (Jazz Classics 514 B, matrix 514-B, 1928) to grudgemixes Drive; sovietfilm status note deposited (session 78)
 
 ### Task claimed
 Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
