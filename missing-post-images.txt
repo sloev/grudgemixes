@@ -7,6 +7,7 @@ posts/_mixtapes/010-the-inherited-account.md
 posts/_mixtapes/011-the-public-answer.md
 posts/_mixtapes/013-unwanted.md
 posts/_recordings/021-anders-enevig-tapes-dansk-folkemindesamling-incl-agnes-sambleben.md
+posts/_recordings/022-anões-de-jardim-demo.md
 posts/_recordings/031-bentley-ball-jesse-james-1919.md
 posts/_recordings/032-bezazian-bam-porotan-1916.md
 posts/_recordings/036-bronisław-piłsudskis-wax-cylinders-190205.md
@@ -74,5 +75,4 @@ posts/_recordings/228-吉田奈良丸-勝田新左エ門-victor-5018150182-catal
 posts/_recordings/231-john-d-weaver-fox-chase-afs-9833a3-1938.md
 posts/_recordings/232-timmonsville-tobacco-workers-work-songs-1937.md
 posts/_recordings/233-hicks-carmichael-ballad-kirkland-1937.md
-posts/_recordings/234-vivaldirt-four-seasons-in-real-time.md
 posts/_recordings/235-oso-kuka-gramophone-shkoder-1908.md
