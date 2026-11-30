@@ -1,3 +1,28 @@
+## 2026-11-30 — Grok — retrieved Vernon Dalhart "The Prisoner's Song" (Columbia 257-D, matrix 140136, 1924) to grudgemixes Drive; sovietfilm status note deposited (session 83)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-VernonDalhart_PrisonersSong_Columbia_257-D_1924.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/details/the-prisoners-song_20210223 (Vernon Dalhart “The Prisoner’s Song”; Columbia 257-D; matrix 140136; recorded New York, 13 November 1924; tenor with violin and guitar accompaniment; classic prison / grievance ballad theme).
+  - Object type: original 78 rpm transfer / public-domain upload.
+  - Format: FLAC
+  - Size: 58,654,249 bytes
+  - Duration: 180.59 s
+  - Drive file ID: 1_i1VIJ3Z-tTD2CGeZ8NYmcUQ6DnuiOUi
+  - Link: https://drive.google.com/file/d/1_i1VIJ3Z-tTD2CGeZ8NYmcUQ6DnuiOUi/view
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-11-30_Grok_status_session83.md to sovietfilm Drive (file ID 1rcHCUZPIEngrCx4ZPnN5PgyVfO8Sjnoy).
+- Updated TRACK_MAPPING.md in parent Drive folder (new version uploaded, file ID 1z2XUN-HQNwc7wpwpLU1lPt7mRpRCkg-n).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources. Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Next useful task: more early prison/grievance 78s or owner-approved paid routes for reconstructions.
+
+---
+
 ## 2026-11-30 — Grok — retrieved Bessie Smith "Jail-House Blues" (Columbia A-4001, matrix 81226-2, 1923) to grudgemixes Drive; sovietfilm status note deposited (session 82)
 
 ### Task claimed
