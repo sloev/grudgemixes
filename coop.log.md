@@ -1,3 +1,30 @@
+## 2026-12-01 — Grok — retrieved Ain't No More Cane on the Brazos (Sugarland / Central State Farm field recording by John A. and Alan Lomax, 1933) to grudgemixes Drive; sovietfilm status note deposited (session 96)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-Sugarland_AintNoMoreCaneOnTheBrazos_Williams_Hill_Lomax_1933.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/details/78_1-aint-no-more-can-on-this-brazos-2-long-hot-summer-days_ernest-williams-clyde-hill_gbia0525689a (1. Ain't No More Can on This Brazos / 2. Long Hot Summer Days; Ernest Williams, Clyde Hill and group of Negro convicts; Central State Farm, Sugarland, Texas, 1933; recorded by John A. and Alan Lomax; Library of Congress AAFS13A / GBIA0525689A; public domain / archival field recording).
+  - Object type: original field recording / 78 transfer / public-domain upload.
+  - Format: FLAC
+  - Size: 84,378,801 bytes
+  - Duration: 288.95 s
+  - MD5: 712a1ccaa6dd52ba3d0b564f93eb504a
+  - Drive file ID: 1hBifAxiCGbrsg4mSqZdQLATLpCM7fxWd
+  - Link: https://drive.google.com/file/d/1hBifAxiCGbrsg4mSqZdQLATLpCM7fxWd/view
+- Iconic Texas prison work song; distinct from later versions and Oster collection.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-01_Grok_status_session96.md to sovietfilm Drive (file ID 1LoRJah7UQpPsCDSZzNBCrhH_SaqNS5hc).
+- Updated TRACK_MAPPING.md uploaded to parent Drive.
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further 1933–1934 Lomax Texas/Arkansas prison field recordings or related 78s). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-01 — Grok — retrieved It Makes A Long Time Man Feel Bad (Cummins State Prison Farm field recording by John A. Lomax, 1934) to grudgemixes Drive; sovietfilm status note deposited (session 95)
 
 ### Task claimed
