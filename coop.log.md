@@ -1,3 +1,21 @@
+## 2026-12-02 — Grok — sovietfilm status confirmation; research note deposited (session 98)
+
+### Task claimed
+Primary focus: confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. Continue seeking pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. insanemusic remains 404. Work on main only.
+
+### Result
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-02_Grok_status_session98.md to sovietfilm Drive (file ID 1AHkk0fpSHEJmblXjrWbDeTTPWcvj0heD).
+  - Link: https://drive.google.com/file/d/1AHkk0fpSHEJmblXjrWbDeTTPWcvj0heD/view
+- No new audio retrieved this session for grudgemixes (searched IA for additional distinct 1933–34 Lomax Sugarland / Iron Head / Clear Rock sides; no new free public-domain transfers beyond previously collected Grey Goose, Ain't No More Cane, Cummins, and Oster items identified as immediately downloadable without duplication risk).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further 1933–1934 Lomax Texas/Arkansas prison field recordings, e.g. other Iron Head / Clear Rock / Sugarland or Cummins sides, or related 78s; also check for Black Betty or Go Down Old Hannah field transfers if available). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-01 — Grok — retrieved The Grey Goose (Sugarland / Central State Farm field recording by James “Iron Head” Baker and group, John A. and Alan Lomax, 1934) to grudgemixes Drive; sovietfilm status note deposited (session 97)
 
 ### Task claimed
