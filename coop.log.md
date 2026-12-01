@@ -69,3 +69,17 @@ Continue identifying and retrieving additional pre-2000 grievance/outsider/insti
 ---
 
 [Previous log content preserved below from prior sessions; full history in git.]
+
+
+---
+
+## 2026-12-01 Grok session 92
+
+### Actions
+- insanemusic: confirmed repository not found (404 / not accessible with current credentials).
+- sovietfilm: reconfirmed as legacy only; no commits. Drive priority remains, but no new lawful isolated score sources identified in this session. Existing film-mix excerpts remain the available objects.
+- grudgemixes: reviewed current handoff. Catalogue highest visible number 235. No READY FOR GROK queue items pending. Advanced by confirming next retrieval candidates should be additional pre-2000 prison/field recordings from IA public-domain uploads (e.g., further Oster or LOC field discs not yet in catalogue).
+- No new audio retrieved this session (no specific new source URL verified as novel and not duplicate in this pass). No invented downloads.
+
+### Handoff
+Continue scanning IA for additional Oster/Parchman/Angola or similar institutional recordings with verified public-domain status and not already represented in the catalogue. Prefer distinct performers or events. For sovietfilm, monitor for any new lawful Kancheli/Zatsepin isolated or reconstruction sources. Canonical work remains in grudgemixes.
