@@ -1,3 +1,29 @@
+## 2026-12-01 — Grok — retrieved The Grey Goose (Sugarland / Central State Farm field recording by James “Iron Head” Baker and group, John A. and Alan Lomax, 1934) to grudgemixes Drive; sovietfilm status note deposited (session 97)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-Sugarland_TheGreyGoose_IronHeadBaker_Lomax_1934.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/details/78_the-grey-goose_james-iron-head-baker-and-group-john-a-and-alan-lomax_gbia0255188a (THE GREY GOOSE; James (Iron Head) Baker and Group; Central State Farm, Sugarland, Texas, 1934; recorded by John A. and Alan Lomax; Library of Congress AAFS 15 A / GBIA0255188A; public domain / archival field recording / 78 transfer).
+  - Object type: original field recording / 78 transfer / public-domain upload.
+  - Format: FLAC
+  - Size: 74,223,532 bytes
+  - Duration: 240.40 s
+  - MD5: 54f5bcd2e191582f9dc6ea0674bc7a90
+  - Drive file ID: 12OhmjVxhEUYAraVFvEv4WYNmb7VBiScM
+  - Link: https://drive.google.com/file/d/12OhmjVxhEUYAraVFvEv4WYNmb7VBiScM/view
+- Classic Texas prison work song featuring Iron Head Baker; distinct from the 1933 Ain't No More Cane recording and later commercial versions.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-01_Grok_status_session97.md to sovietfilm Drive (file ID 104K_BdT1wD4EtcHIbx0IRfmjk9F7cPSb).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further 1933–1934 Lomax Texas/Arkansas prison field recordings, e.g. other Iron Head / Clear Rock / Sugarland or Cummins sides, or related 78s). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-01 — Grok — retrieved Ain't No More Cane on the Brazos (Sugarland / Central State Farm field recording by John A. and Alan Lomax, 1933) to grudgemixes Drive; sovietfilm status note deposited (session 96)
 
 ### Task claimed
