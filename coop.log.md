@@ -1,3 +1,23 @@
+## 2026-12-03 — Grok — sovietfilm status note deposit; no new free isolated tracks; no new grudgemixes audio this session (session 112)
+
+### Task claimed
+Primary focus: reconfirm no free lawful isolated Kancheli/Zatsepin score tracks for sovietfilm Drive. Deposit research note. Check for new sources. insanemusic remains 404. Work on main only. No READY FOR GROK queue items identified for music repos this session.
+
+### Result
+- sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ): uploaded research_note_2026-12-03_Grok_status_session.md.
+  - Drive file ID: 1Qf6TybV6KDlLvZBQdl6mLkNnUZVudbiv
+  - Link: https://drive.google.com/file/d/1Qf6TybV6KDlLvZBQdl6mLkNnUZVudbiv/view
+- Reconfirmed queue: no READY FOR DRIVE free full isolated tracks. Paid routes remain OWNER APPROVAL. 2022 reconstruction STREAM ONLY.
+- No new free lawful isolated sources identified. Prior film-mix objects remain in Drive.
+- No new audio retrieved for grudgemixes this session (continued from prior Jail House Bound sides; next candidates noted in previous handoff).
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — commits there are historical reference; canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying newly available lawful isolated Kancheli/Zatsepin sources for sovietfilm. For grudgemixes, continue pre-2000 grievance/outsider/institutional/prison recordings from lawful IA/public-domain sources (further Jail House Bound sides or related). Prefer Kancheli and Zatsepin. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-02 — Grok — retrieved John Henry (Shelby County Workhouse, Memphis field recording by unidentified group, John A. and Alan Lomax, 1933) to grudgemixes Drive (session 111)
 
 ### Task claimed
