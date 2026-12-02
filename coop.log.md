@@ -1,3 +1,40 @@
+## 2026-12-02 — Grok — retrieved Set Down, Servant (Adie Corbin and Ed Frierson, Tennessee State Prison, Nashville, 1933) and Levee Camp Holler (John “Black Sampson” Gibson, Tennessee State Prison, Nashville, 1933) to grudgemixes Drive (session 109)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US-TN_SetDownServant_AdieCorbin_EdFrierson_Lomax_1933.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/jail%20house%20bound%20-%20john%20lomax%27s%20first%20southern%20prison%20recordings%2C%201933%20%28flac%20vbr0%20pdf%29.zip/jail%20house%20bound%20-%20john%20lomax%27s%20first%20southern%20prison%20recordings%2C%201933%20%28flac%2Bvbr0%2Bpdf%29%2Fflac%2F20%20-%20set%20down%2C%20servant.flac (from the Jail House Bound collection: John Lomax’s First Southern Prison Recordings, 1933; track 20 — Set Down, Servant by Adie Corbin and Ed Frierson; recorded August 1933 at Tennessee State Prison, Nashville; public domain / archival field recording / 2012 remaster from original acetates).
+  - Object type: original field recording / remastered transfer / public-domain upload.
+  - Format: FLAC
+  - Size: 6,588,608 bytes
+  - Duration: 136.36 s
+  - MD5: 753d70fe7672e22aea75e976fcf41745
+  - Drive file ID: 1dAKZporumXKKStM0_nj9-vAiw9cOhMNg
+  - Link: https://drive.google.com/file/d/1dAKZporumXKKStM0_nj9-vAiw9cOhMNg/view
+- Downloaded and uploaded GM-US-TN_LeveeCampHoller_JohnBlackSampsonGibson_Lomax_1933.flac to grudgemixes Drive folder.
+  - Source: https://archive.org/download/jillem-full-archive_2/jail%20house%20bound%20-%20john%20lomax%27s%20first%20southern%20prison%20recordings%2C%201933%20%28flac%20vbr0%20pdf%29.zip/jail%20house%20bound%20-%20john%20lomax%27s%20first%20southern%20prison%20recordings%2C%201933%20%28flac%2Bvbr0%2Bpdf%29%2Fflac%2F21%20-%20levee%20camp%20holler.flac (track 21 — Levee Camp Holler by John “Black Sampson” Gibson; recorded August 1933 at Tennessee State Prison, Nashville).
+  - Object type: original field recording / remastered transfer / public-domain upload.
+  - Format: FLAC
+  - Size: 4,852,602 bytes
+  - Duration: 108.76 s
+  - MD5: a16b59dbd092d790ef0da95494add020
+  - Drive file ID: 1tuSe7oWwJ0SrUw5V-9orDiX-4nWhEhBU
+  - Link: https://drive.google.com/file/d/1tuSe7oWwJ0SrUw5V-9orDiX-4nWhEhBU/view
+- Classic Tennessee prison spiritual / work holler; continues the Jail House Bound collection sides following the Allen Prothero track. Gibson was persuaded to sing despite having taken up the sanctified life.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-02_Grok_status_session109.md to sovietfilm Drive (file ID 1AtbbtRtSWqjACtojoXEG6o_0rG76E-Br).
+  - Link: https://drive.google.com/file/d/1AtbbtRtSWqjACtojoXEG6o_0rG76E-Br/view
+- Updated TRACK_MAPPING.md uploaded to parent Drive (file ID 1k1e2YUuks_qWHwDCNaP7-NtxUmXJ0Kz7).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 2 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further Jail House Bound sides such as tracks 22–23: Track Lining Song, Steel Laying Holler; or related 78s; also Go Down Old Hannah if available from other Lomax collections). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-02 — Grok — retrieved John Henry (Shelby County Workhouse, Memphis field recording by unidentified group, John A. and Alan Lomax, 1933) and Jumping Judy (Allen Prothero, Tennessee State Prison, Nashville, 1933) to grudgemixes Drive (session 108)
 
 ### Task claimed
