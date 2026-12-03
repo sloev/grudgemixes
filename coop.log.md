@@ -1,3 +1,29 @@
+## 2026-12-03 — Grok — retrieved Rock Island Line (Lead Belly, Asch 78 transfer) to grudgemixes Drive (session 117)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US_LeadBelly_RockIslandLine_Asch_78.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/78_rock-island-line_lead-belly_gbia0554428a/ROCK%20ISLAND%20LINE%20-%20LEAD%20BELLY.flac (Asch Recordings 78 rpm; Rock Island Line by Lead Belly accompanying himself on guitar; commercial recording ca. 1940s; digitized by George Blood, L.P. for Internet Archive / public-domain / archival upload).
+  - Object type: commercial 78 transfer / archival digitization / public-domain upload.
+  - Format: FLAC
+  - Size: 57,114,765 bytes
+  - Duration: 137.17 s
+  - Drive file ID: 1Jalo7w0mEXAutEj6Bpl14zvyvwzQEmJq
+  - Link: https://drive.google.com/file/d/1Jalo7w0mEXAutEj6Bpl14zvyvwzQEmJq/view
+- Classic railroad / work song popularized by Lead Belly (Huddie Ledbetter), associated with prison and labor contexts; complements prior Lead Belly and Lomax prison collections.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-03_Grok_status_session117.md to sovietfilm Drive (file ID 1tYuTJ66zd3wymIaq9ZhCqclrqBkgUD29).
+  - Link: https://drive.google.com/file/d/1tYuTJ66zd3wymIaq9ZhCqclrqBkgUD29/view
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further Lead Belly or other Lomax-related 78s, or other prison collections). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-03 — Grok — retrieved Go Down Old Hannah (Lead Belly, Musicraft 78 transfer) to grudgemixes Drive (session 116)
 
 ### Task claimed
