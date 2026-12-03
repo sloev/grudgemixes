@@ -1,3 +1,29 @@
+## 2026-12-03 — Grok — retrieved Midnight Special (Lead Belly with Woody Guthrie & Cisco Houston, Asch 78 transfer) to grudgemixes Drive (session 118)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US_LeadBelly_MidnightSpecial_Asch_78.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/78_midnight-special_lead-belly-woody-guthrie-cisco-houston_gbia0189127a/MIDNIGHT%20SPECIAL%20-%20LEAD%20BELLY%20-%20Woody%20Guthrie.flac (Asch Recordings 78 rpm; Midnight Special by Lead Belly with Woody Guthrie and Cisco Houston; commercial recording ca. 1940s; digitized by George Blood, L.P. for Internet Archive / public-domain / archival upload).
+  - Object type: commercial 78 transfer / archival digitization / public-domain upload.
+  - Format: FLAC
+  - Size: 51,524,619 bytes
+  - Duration: 139.79 s
+  - Drive file ID: 1fB7aopb7PZLQgyFZZTza51NmcBw7-apx
+  - Link: https://drive.google.com/file/d/1fB7aopb7PZLQgyFZZTza51NmcBw7-apx/view
+- Classic prison / railroad work song “Midnight Special” popularized by Lead Belly (Huddie Ledbetter); associated with Southern prison folklore and labor; complements prior Lead Belly commercializations and Lomax field collections.
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- Uploaded research note research_note_2026-12-03_Grok_status_session118.md to sovietfilm Drive (file ID 1PH5_zxzbGceLA85Iz-jMeVMQrAwVQL5k).
+  - Link: https://drive.google.com/file/d/1PH5_zxzbGceLA85Iz-jMeVMQrAwVQL5k/view
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further Lead Belly or other Lomax-related 78s, or other prison collections). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-03 — Grok — retrieved Rock Island Line (Lead Belly, Asch 78 transfer) to grudgemixes Drive (session 117)
 
 ### Task claimed
