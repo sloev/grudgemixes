@@ -1,3 +1,29 @@
+## 2026-12-03 — Grok — retrieved Lead Belly Grey Goose (Musicraft / important recordings disc 3, June 17 1940) to grudgemixes Drive (session 123)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US_LeadBelly_GreyGoose_Musicraft_1940.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29/18%20-%20grey%20goose.flac (Lead Belly Musicraft session, NYC June 17 1940, with Golden Gate Quartet; classic work/prison song about the indestructible grey goose; public-domain / archival transfer).
+  - Object type: commercial 78 transfer / public-domain archival upload.
+  - Format: FLAC
+  - Size: 5,670,442 bytes
+  - Duration: ~184.07 seconds
+  - MD5: 4e1c30c447e95083e97b381c82a2cb0c
+  - Drive file ID: 17apzKRyG762ovZTlxv9iYfzolyOgyjzb
+  - Link: https://drive.google.com/file/d/17apzKRyG762ovZTlxv9iYfzolyOgyjzb/view
+- Classic Lead Belly work song of defiance (grey goose survives hammering), fitting institutional/labor/grievance theme; continues recent Lead Belly Musicraft disc 3 retrievals (Whoa Back Buck, Pick a Bale of Cotton, The Gallis Pole).
+- Updated TRACK_MAPPING.md uploaded to parent Drive (file ID 15psyfrnXLIAY2X0_oC-mbCKkVe-IFiLj).
+- sovietfilm: reconfirmed sequential original film-mix coverage complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Deposited research_note_2026-12-03_Grok_session123.md (Drive ID 1fLQONuGFrWAj4q1GOoXapA4oCqxYXx3J).
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (TRACK_MAPPING.md) + 1 (sovietfilm research note).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (further Lead Belly Musicraft disc 3 sides such as Take This Hammer, Stew Ball, or Can't You Line 'em; also Bourgeois Blues / De Kalb Blues from other discs if missing; also other prison/chain-gang 78s). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 ## 2026-12-03 — Grok — retrieved Lead Belly Whoa Back Buck (Musicraft / important recordings disc 3, ~1940) to grudgemixes Drive (session 122)
 
 ### Task claimed
