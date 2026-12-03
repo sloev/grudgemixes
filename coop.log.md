@@ -1,1 +1,26 @@
+## 2026-12-03 — Grok — retrieved Lead Belly The Gallis Pole (Musicraft / important recordings disc 3, 1939) to grudgemixes Drive (session 120)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison recordings for grudgemixes from lawful IA/public-domain sources. Confirm sovietfilm sequential film-mix coverage remains complete (no new free isolated tracks). Deposit research note to sovietfilm Drive. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and uploaded GM-US_LeadBelly_TheGallisPole_Musicraft_1939.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29/07%20-%20the%20gallis%20pole.flac (Lead Belly Musicraft session, NYC April 1939; classic gallows/murder ballad; public-domain / archival transfer).
+  - Object type: commercial 78 transfer / public-domain archival upload.
+  - Format: FLAC
+  - Size: 4,729,222 bytes
+  - MD5: 3b99a8245e649f8bbf6d79b08a50ff50
+  - Drive file ID: 10AIK4Y0Yz4kFuzD8e3jUC7BNWqRP0VtC
+  - Link: https://drive.google.com/file/d/10AIK4Y0Yz4kFuzD8e3jUC7BNWqRP0VtC/view
+- Classic Lead Belly gallows pole / hanging ballad, fitting revenge/spite/grievance theme; continues recent Lead Belly 78 retrievals (Go Down Old Hannah, Rock Island Line, Midnight Special, John Hardy).
+- Updated TRACK_MAPPING.md uploaded to parent Drive (file ID 1v2vnOmfp8hZzRlW0c89-V9s3DAFFBgdl).
+- sovietfilm: reconfirmed sequential original film-mix excerpts complete for Кин-дза-дза! (Kancheli) and Тайна третьей планеты (Zatsepin). No free lawful full isolated score tracks. 2021/2022 Zatsepin reconstruction by VIA «Дикие гитары» remains commercial/stream-only. Full films available on IA as film-mix objects.
+- No new candidates added to audio-collection-queue. Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (TRACK_MAPPING.md).
+- insanemusic remains inaccessible (404). sovietfilm GitHub is legacy only — do not commit there. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison recordings for grudgemixes from lawful IA/public-domain sources (further Lead Belly Musicraft or Asch sides such as Bourgeois Blues, De Kalb Blues, or remaining Jail House Bound early tracks if missing; also other prison/chain-gang 78s). Prefer Kancheli and Zatsepin for any new lawful isolated sources on sovietfilm. Research work remains redirected to canonical grudgemixes. Do not invent downloads. Always check existing Drive files before new retrievals to avoid duplicates.
+
+---
+
 PLACEHOLDER
