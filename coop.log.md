@@ -1,3 +1,26 @@
+## 2026-12-04 — Grok — retrieved Lead Belly Rock Island Line (Musicraft / important recordings disc 4) to grudgemixes Drive (session 142)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Continue Lead Belly Musicraft disc 4 sides (next after Ella Speed: Rock Island Line). Confirm sovietfilm status; insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_RockIslandLine_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/12%20-%20rock%20island%20line.flac (Lead Belly; folk/work song / railroad ballad "Rock Island Line"; public-domain / archival transfer from the JSP/important recordings set; object type: commercial 78 transfer / public-domain archival upload).
+  - Format: FLAC
+  - Size: 6,032,595 bytes
+  - Duration: ~175.87 seconds
+  - MD5: 9db0113b4c81e2cde32ec38b4693b998
+  - Drive file ID: 1wE9OUJWudjtF5wjwNd6pm7shr54cROPm
+  - Link: https://drive.google.com/file/d/1wE9OUJWudjtF5wjwNd6pm7shr54cROPm/view
+- Continues sequential Lead Belly Musicraft disc 4 retrievals (prior: Ella Speed).
+- sovietfilm: reconfirmed no free lawful full isolated Kancheli/Zatsepin score tracks available. Prior film-mix coverage remains. Deposited status research note to sovietfilm Drive (ID 134k_tMRri9Jm5eWAT_Ee0TPHs0Kj9nsE). insanemusic remains inaccessible (404). Canonical workspace is grudgemixes; sovietfilm is legacy/reference-only.
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note).
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (next Lead Belly disc 4 side: Tell Me Baby, or other discs / prison/chain-gang 78s). Prefer Kancheli (Кин-дза-дза!) and Zatsepin (Тайна третьей планеты) for any new lawful isolated sources on sovietfilm. Label object types strictly. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-04 — Grok — retrieved Lead Belly Ella Speed (Musicraft / important recordings disc 4) to grudgemixes Drive (session 141)
 
 ### Task claimed
