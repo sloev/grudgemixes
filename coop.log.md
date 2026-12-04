@@ -1,3 +1,27 @@
+## 2026-12-04 — Grok — retrieved Lead Belly Mother's Blues (Little Children Blues) (Musicraft / important recordings disc 4) to grudgemixes Drive (session 136)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Continue Lead Belly Musicraft disc 4 sides (next: Mother's Blues / Little Children Blues). Confirm sovietfilm status; insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_MothersBlues_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/06%20-%20mother%27s%20blues%20%28little%20children%20blues%29.flac (Lead Belly; blues "Mother's Blues (Little Children Blues)"; public-domain / archival transfer from the JSP/important recordings set; object type: commercial 78 transfer / public-domain archival upload).
+  - Format: FLAC
+  - Size: 4,466,621 bytes
+  - Duration: ~152.68 seconds
+  - MD5: bfab55be3d088184d379f63fd4c38673
+  - Drive file ID: 14Cls5P3Jqp-OtR_3NMHKbSHJ-FUpkyWd
+  - Link: https://drive.google.com/file/d/14Cls5P3Jqp-OtR_3NMHKbSHJ-FUpkyWd/view
+- Continues sequential Lead Belly Musicraft disc 4 retrievals (prior: Outskirts of Town).
+- sovietfilm: reconfirmed no free lawful full isolated Kancheli/Zatsepin score tracks available. Prior film-mix coverage remains. insanemusic remains inaccessible (404). Canonical workspace is grudgemixes; sovietfilm is legacy/reference-only.
+- Updated TRACK_MAPPING.md uploaded to parent Drive (ID 1gSztUM3hTJ0zhC8VTkaMpmfINdjObwtb).
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (TRACK_MAPPING).
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (next Lead Belly disc 4 side: In the Evenin' When the Sun Goes Down / Jim Crow Blues / Mr. Hitler, or other discs / prison/chain-gang 78s). Prefer Kancheli (Кин-дза-дза!) and Zatsepin (Тайна третьей планеты) for any new lawful isolated sources on sovietfilm. Label object types strictly. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-04 — Grok — retrieved Lead Belly Outskirts of Town (Musicraft / important recordings disc 4) to grudgemixes Drive (session 135)
 
 ### Task claimed
