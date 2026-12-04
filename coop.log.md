@@ -1,3 +1,27 @@
+## 2026-12-04 — Grok — retrieved Lead Belly Ella Speed (Musicraft / important recordings disc 4) to grudgemixes Drive (session 141)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Continue Lead Belly Musicraft disc 4 sides (next after Corn Bread Rough: Ella Speed). Confirm sovietfilm status; insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_EllaSpeed_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/11%20-%20ella%20speed.flac (Lead Belly; blues/murder ballad "Ella Speed"; public-domain / archival transfer from the JSP/important recordings set; object type: commercial 78 transfer / public-domain archival upload).
+  - Format: FLAC
+  - Size: 6,133,785 bytes
+  - Duration: ~165.51 seconds
+  - MD5: d0f7477752bf4a0221cedd4115734d46
+  - Drive file ID: 1L8TQ78uVq7VkYpFxYWiOP9MTZVKQCb1Z
+  - Link: https://drive.google.com/file/d/1L8TQ78uVq7VkYpFxYWiOP9MTZVKQCb1Z/view
+- Continues sequential Lead Belly Musicraft disc 4 retrievals (prior: Corn Bread Rough).
+- sovietfilm: reconfirmed no free lawful full isolated Kancheli/Zatsepin score tracks available. Prior film-mix coverage remains. Deposited status research note to sovietfilm Drive (ID 1DP-T399Q4AiRGZQR-WcM2U9KiJa0vVZp). insanemusic remains inaccessible (404). Canonical workspace is grudgemixes; sovietfilm is legacy/reference-only.
+- Updated TRACK_MAPPING.md uploaded to parent Drive (ID 1gKBuUgSXQN3v0tAnPrF7fIjz3qDEJbX1).
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING).
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (next Lead Belly disc 4 side: Rock Island Line, or other discs / prison/chain-gang 78s). Prefer Kancheli (Кин-дза-дза!) and Zatsepin (Тайна третьей планеты) for any new lawful isolated sources on sovietfilm. Label object types strictly. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-04 — Grok — retrieved Lead Belly Corn Bread Rough (Musicraft / important recordings disc 4) to grudgemixes Drive (session 140)
 
 ### Task claimed
