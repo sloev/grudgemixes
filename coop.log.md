@@ -1,3 +1,27 @@
+## 2026-12-04 — Grok — retrieved Lead Belly Ain't You Glad (Musicraft / important recordings disc 3) to grudgemixes Drive (session 131)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Continue Lead Belly Musicraft disc 3 sides (next: Ain't You Glad). Confirm sovietfilm status; insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_AintYouGlad_Musicraft_disc3.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%203%20%28flac%29/26%20-%20ain't%20you%20glad.flac (Lead Belly; spiritual/work song "Ain't You Glad" with Sonny Terry; public-domain / archival transfer from the JSP/important recordings set; object type: commercial 78 transfer / public-domain archival upload).
+  - Format: FLAC
+  - Size: 3,834,518 bytes
+  - Duration: ~123.41 seconds
+  - MD5: 72d3fb82796084a30d5d6bec3c5a00f1
+  - Drive file ID: 1m-iDphfIBdkinnZvU8zWjC9ftHMcmuWF
+  - Link: https://drive.google.com/file/d/1m-iDphfIBdkinnZvU8zWjC9ftHMcmuWF/view
+- Continues sequential Lead Belly Musicraft disc 3 retrievals (prior: How Long; disc 3 now complete for sequential retrieval).
+- sovietfilm: reconfirmed no free lawful full isolated Kancheli/Zatsepin score tracks available. Prior film-mix coverage remains. Deposited status research note to sovietfilm Drive (ID 1PCnrmsUVXf6SCxMe3jYa0mS21SR3Qb5C). insanemusic remains inaccessible (404). Canonical workspace is grudgemixes; sovietfilm is legacy/reference-only.
+- Updated TRACK_MAPPING.md uploaded to parent Drive (ID 1WGjAGgcvvh_GTUGtOPimYWL_K1a5bHoO).
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + 1 (TRACK_MAPPING).
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (next: Lead Belly disc 4 / other discs / prison/chain-gang 78s / field recordings). Prefer Kancheli (Кин-дза-дза!) and Zatsepin (Тайна третьей планеты) for any new lawful isolated sources on sovietfilm. Label object types strictly. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-04 — Grok — retrieved Lead Belly How Long (Musicraft / important recordings disc 3) to grudgemixes Drive (session 130)
 
 ### Task claimed
