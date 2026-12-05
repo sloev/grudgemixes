@@ -1,3 +1,23 @@
+## 2026-12-05 — Grok — Lead Belly Musicraft disc 4 continuation (session 149)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next Lead Belly Musicraft disc 4 track after Irene: On a Christmas Day.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_OnAChristmasDay_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1i93XMpxyngZG5FSryyAjzRVW8jPXOQXN
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/16%20-%20on%20a%20christmas%20day.flac
+  - Object type: commercial 78 transfer / public-domain archival upload from JSP Important Recordings set.
+  - Format: FLAC; size: 7141531 bytes; duration: ~172.15s; MD5: 4e0686eb131c885e066b3ed5160bca72
+- Updated TRACK_MAPPING.md in parent Drive folder (new version ID: 1fiskS-mlFHAURWXLwwUUZ0m067ByBKFh).
+- insanemusic remains 404; no work there.
+- sovietfilm: status note deposited; no new isolated tracks.
+
+### Handoff
+Continue Lead Belly Musicraft disc 4 series (next: Backwater Blues) or scan for additional pre-2000 public-domain sources. Verify playback on new deposit.
+
+---
+
 ## 2026-12-05 09:17 CET — Grok 4.7 — archival audio acquisition — DONE
 
 - Read AGENTS.md / README.md; coop.log.md and TRACK_MAPPING.md were empty or prior versions in Drive.
