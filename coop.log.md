@@ -1,3 +1,27 @@
+## 2026-12-05 — Grok — retrieved Lead Belly Take This Hammer (Musicraft / important recordings disc 4) to grudgemixes Drive (session 144)
+
+### Task claimed
+Primary focus: identify and retrieve additional pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources. Continue Lead Belly Musicraft disc 4 sides (next after Tell Me Baby: Take This Hammer). Confirm sovietfilm status; insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_TakeThisHammer_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/14%20-%20take%20this%20hammer.flac (Lead Belly; prison work song "Take This Hammer"; public-domain / archival transfer from the JSP/important recordings set; object type: commercial 78 transfer / public-domain archival upload).
+  - Format: FLAC
+  - Size: 6,856,489 bytes
+  - Duration: ~174.55 seconds
+  - MD5: c9d282a2eb76afc02e2c8eb074d5a800
+  - Drive file ID: 1C3EK4p8KlF5BQLRVFCUW65MVpLtf5NbX
+  - Link: https://drive.google.com/file/d/1C3EK4p8KlF5BQLRVFCUW65MVpLtf5NbX/view
+- Continues sequential Lead Belly Musicraft disc 4 retrievals (prior: Tell Me Baby).
+- Updated TRACK_MAPPING.md in parent Drive (new ID 1V92OsAd050ct4OmYM4bdADbxqB_zxV-9).
+- sovietfilm: reconfirmed no free lawful full isolated Kancheli/Zatsepin score tracks available. Prior film-mix coverage remains. Deposited status research note to sovietfilm Drive (ID 167wEedmZ5DMn02aMgANQs38rT5m9b5Er). insanemusic remains inaccessible (404). Canonical workspace is grudgemixes; sovietfilm is legacy/reference-only.
+- Metrics: New candidate entries added: 0; Entries now READY FOR DRIVE: 0; Files uploaded and verified in Drive this session: 1 (grudgemixes audio) + 1 (sovietfilm research note) + updated mapping.
+
+### Handoff
+Continue identifying and retrieving additional pre-2000 grievance/outsider/institutional/murder-ballad/outlaw/prison/work-song recordings for grudgemixes from lawful IA/public-domain sources (next Lead Belly disc 4 side: Poor Boy or subsequent, or other discs / prison/chain-gang 78s). Prefer Kancheli (Кин-дза-дза!) and Zatsepin (Тайна третьей планеты) for any new lawful isolated sources on sovietfilm. Label object types strictly. Do not invent downloads. Always check existing Drive files before new retrievals.
+
+---
+
 ## 2026-12-05 — Grok — retrieved Lead Belly Tell Me Baby (Musicraft / important recordings disc 4) to grudgemixes Drive (session 143)
 
 ### Task claimed
