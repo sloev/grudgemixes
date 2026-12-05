@@ -1,3 +1,23 @@
+## 2026-12-05 — Grok — Lead Belly Backwater Blues retrieval (session 150)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 149 On a Christmas Day: Backwater Blues.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_BackwaterBlues_Capitol_1944.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1nTkmSmFZGemArz2SlX-D7Z-pVFCdFwOD
+  - Source: https://archive.org/details/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano (track 6, needle-drop of Capitol T 1821, 1944 sessions / 1962 LP)
+  - Object type: commercial LP transfer / needle-drop archival upload (public domain in Canada).
+  - Format: FLAC; size: 18184511 bytes; duration: ~184.3s
+- Deposited research_note_2026-12-05_Grok_LeadBelly_Backwater.md to parent Drive folder (ID: 1ZO4e1ssa0YvcamLSin6iZME4zpOG_3dK).
+- sovietfilm: status note deposited (ID: 1TlAzwLU0Uyd90b5ChzrJSV0XKt9qjy7y); no new isolated full tracks (commercial barriers for Kancheli/Zatsepin full scores).
+- insanemusic remains inaccessible (404).
+
+### Handoff
+Continue Lead Belly Capitol/Musicraft series (next: Tell Me Baby) or scan additional pre-2000 public-domain sources. Verify playback on new deposit. For sovietfilm, continue seeking lawful accessible soundtrack sources or bounded film-mix excerpts.
+
+---
+
 ## 2026-12-05 — Grok — Lead Belly Musicraft disc 4 continuation (session 149)
 
 ### Task claimed
