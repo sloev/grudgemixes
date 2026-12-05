@@ -1,3 +1,27 @@
+## 2026-12-05 — Grok — Lead Belly Western Plain retrieval + sovietfilm Zatsepin film-mix (session 153)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 152 Eagle Rock Rag: Western Plain from same Capitol LP needle-drop. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_WesternPlain_Capitol_1944.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1kzs0aQafIGdodlvseU4BQMEDzp1RPENI
+  - Source: https://archive.org/details/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano (track 10, needle-drop of Capitol T 1821, 1944 sessions / 1962 LP)
+  - Object type: commercial LP transfer / needle-drop archival upload (public domain in Canada).
+  - Format: FLAC; size: 16111600 bytes; duration: 167.743s
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_120-180s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1g3d2uEMIqwoOEg7Ylx9qP6qu7HsLMno7
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 120-180s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety)
+  - Format: FLAC; size: 3929361 bytes; duration: 60.0s
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue.
+
+### Handoff
+Continue Lead Belly Capitol series (next: Sweet Mary Blues) or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts.
+
+---
+
 ## 2026-12-05 — Grok — Lead Belly Eagle Rock Rag retrieval + sovietfilm film-mix (session 152)
 
 ### Task claimed
