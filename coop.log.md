@@ -1,3 +1,27 @@
+## 2026-12-05 — Grok — Lead Belly Take This Hammer (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 155)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 154 Tell Me Baby: Take This Hammer from Musicraft disc 4 / JSP Important Recordings set (Hollywood Oct 1944 sessions). For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_TakeThisHammer_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1fvAvPDpCeLcCUlJ8dczcj4mtLPp_Gg4X
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/14%20-%20take%20this%20hammer.flac
+  - Object type: commercial 78 transfer / public-domain archival upload from JSP Important Recordings set (Hollywood sessions 4 Oct 1944 with Paul Mason Howard zither).
+  - Format: FLAC; size: 6856489 bytes; duration: 174.55s
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_240-300s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1ElE_CZDySorXQyWNugKPZ0sUaMrH4KXB
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 240-300s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety)
+  - Format: FLAC; size: 1813077 bytes; duration: 60.0s; MD5: 58c167ae6b8d3df595c05adc5279dfcb
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue.
+
+### Handoff
+Continue Lead Belly Musicraft disc 4 (next: Irene / Goodnight Irene) or Capitol series or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts.
+
+---
+
 ## 2026-12-05 — Grok — Lead Belly Tell Me Baby (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 154)
 
 ### Task claimed
