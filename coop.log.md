@@ -1,3 +1,27 @@
+## 2026-12-05 — Grok — Lead Belly Eagle Rock Rag retrieval + sovietfilm film-mix (session 152)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 151 Tell Me Baby: Eagle Rock Rag from same Capitol LP needle-drop. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_EagleRockRag_Capitol_1944.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1d_DukVwcHEnXZ921cmEboxyAbImYqBh1
+  - Source: https://archive.org/details/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano (track 9, needle-drop of Capitol T 1821, 1944 sessions / 1962 LP)
+  - Object type: commercial LP transfer / needle-drop archival upload (public domain in Canada).
+  - Format: FLAC; size: 16670614 bytes; duration: 172.064s
+- Deposited SF-KinDzaDza_Kancheli_film_mix_excerpt_60-120s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1x66AUOVcD7ruqfHtDKjiqL4Xe_kb-RxN
+  - Source: https://archive.org/details/kindzadza (videoplayback.mp4, 60-120s extracted)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Kin-dza-dza! / Кин-дза-дза!)
+  - Format: FLAC; size: 7766859 bytes; duration: 60.0s
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue.
+
+### Handoff
+Continue Lead Belly Capitol series (next: Western Plain) or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin Тайна третьей планеты if source found).
+
+---
+
 ## 2026-12-05 — Grok — Lead Belly Tell Me Baby retrieval + sovietfilm film-mix (session 151)
 
 ### Task claimed
