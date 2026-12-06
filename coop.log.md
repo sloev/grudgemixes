@@ -1,3 +1,21 @@
+## 2026-12-06 — Grok — sovietfilm Zatsepin film-mix excerpt (960-1020s) (session 167)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Musicraft/JSP disc 4 complete. Scan for next Capitol series or other sources. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Lead Belly Musicraft/JSP Important Recordings disc 4 remains complete. No additional free isolated tracks retrieved this session for grudgemixes.
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_960-1020s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1XwfYrMHcM-MA1QpaE_7zpmdqwc0TPZBx
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 960-1020s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 4764672 bytes approx (4.6M); duration: 60.0s; MD5: 87b5da8d37d7b970e85c415087e162d0
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes.
+
+### Handoff
+Scan additional pre-2000 public-domain sources for Lead Belly Capitol series or other grievance/outsider recordings. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli; next candidate 1020-1080s of Taina tretei planety).
+
 ## 2026-12-06 — Grok — sovietfilm Zatsepin film-mix excerpt (900-960s) (session 166)
 
 ### Task claimed
