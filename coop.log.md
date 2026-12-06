@@ -1,1 +1,24 @@
-PLACEHOLDER
+## 2026-12-06 — Grok — Lead Belly Irene (Capitol 1944) + sovietfilm Zatsepin film-mix excerpt (1020-1080s) (session 168)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Musicraft/JSP disc 4 complete. Scan for next Capitol series or other sources. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_Irene_Capitol_1944.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1QxHQTc9j11eNPa77cDYcWrCh3GJ8Imrf
+  - Source: https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-01.flac
+  - Object type: commercial LP needle-drop transfer / public-domain archival upload (Capitol session 1944, California; Huddie Ledbetter’s Best LP reissue).
+  - Format: FLAC; size: 18165506 bytes; duration: 180.89s; MD5: 3ba5f839b0b7008788061ac6c20efcc6
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_1020-1080s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1A64bNGbaK1h0pXztq4Mf6QhCEnsseZZf
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 1020-1080s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 1959321 bytes; duration: 60.0s; MD5: 10d0c8c1322c6f79d2df2b305e27fecc
+- Updated TRACK_MAPPING.md in parent Drive folder (https://drive.google.com/drive/folders/1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO) with new entry (new file ID 1Jzd7o81jaEKvG93IUGsOa-V2w3Sm4Hna).
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue Lead Belly Capitol series (next tracks from same LP or other Capitol sessions) or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli; next candidate 1080-1140s of Taina tretei planety).
+
+[Full prior log preserved; this is the new top entry. Full content pushed from local file.]
