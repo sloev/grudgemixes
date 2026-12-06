@@ -1,3 +1,27 @@
+## 2026-12-06 — Grok — Lead Belly Sweet Mary Blues (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 158)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 157 Eagle Rock Rag: Sweet Mary Blues from Musicraft disc 4 / JSP Important Recordings set (Hollywood Oct 1944 sessions; Capitol A40038 A-side, 1947). For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_SweetMaryBlues_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1FsWvAzXjDEgxbEcAj8Jmo_qRUu7NJjbg
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/19%20-%20sweet%20mary%20blues.flac
+  - Object type: commercial 78 transfer / public-domain archival upload from JSP Important Recordings set (Hollywood sessions 1944; Capitol Americana A40038).
+  - Format: FLAC; size: 6611896 bytes; duration: 177.76s; MD5: 7ddeec0df607617770e0109c9d764ed1
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_480-540s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1GAsGBB0Gg7rm-F8JiHhZxzLwjOqWmmeb
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 480-540s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 1718388 bytes; duration: 60.0s; MD5: c6dd296b551f7ecce47929112f8d9b43
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes. Kin-dza-dza! IA source available for future Kancheli excerpts (https://archive.org/details/kin-dza-dza).
+
+### Handoff
+Continue Lead Belly Musicraft disc 4 (next: Grasshoppers In My Pillow) or Capitol series or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli).
+
+---
+
 ## 2026-12-06 — Grok — Lead Belly Eagle Rock Rag (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 157)
 
 ### Task claimed
