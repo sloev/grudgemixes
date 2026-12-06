@@ -1,3 +1,25 @@
+## 2026-12-06 — Grok — Lead Belly Shine On Me (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 164)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 163 Howard Hughes: Shine On Me from Musicraft disc 4 / JSP Important Recordings set (NYC 1947). For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_ShineOnMe_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1iUTma0NifQa96DpEY-fmLYs8NredEO5F
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/26%20-%20shine%20on%20me.flac
+  - Object type: commercial 78 transfer / public-domain archival upload from JSP Important Recordings set (NYC 1947).
+  - Format: FLAC; size: 7757780 bytes; duration: 252.11s; MD5: 89493b86d43c5dd4756d933e2f70b41e
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_780-840s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1tvaswdNcKxTsm_Yl3Ifn8cpJMIwmiYJR
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 780-840s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 4367290 bytes; duration: 60.0s; MD5: 300c43a2f320121cc7dbbbcfe6c4fe5a
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue Lead Belly Musicraft disc 4 (next after Shine On Me if available, or Capitol series) or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli).
+
 ## 2026-12-06 — Grok — Lead Belly Howard Hughes (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 163)
 
 ### Task claimed
