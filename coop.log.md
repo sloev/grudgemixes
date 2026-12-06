@@ -1,3 +1,23 @@
+## 2026-12-06 — Grok — Lead Belly Defense Blues (Musicraft/JSP disc 4) retrieval (session 161)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Next after session 160 Diggin' My Potatoes: Defense Blues from Musicraft disc 4 / JSP Important Recordings set (NYC c. June 1946; Asch 5085B with Brownie McGhee, Sonny Terry, Willie the Lion Smith, Pops Foster). For sovietfilm: continue film-mix excerpts. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_DefenseBlues_Musicraft_disc4.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 1l-1r5u7jYSKWdkUqgWV3AOCX5vhn0tW-
+  - Source: https://archive.org/download/jillem-full-archive_2/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29.rar/leadbelly%20-%20important%20recordings%201934%20-%201949%20disc%204%20%28flac%29/22%20-%20defense%20blues.flac
+  - Object type: commercial 78 transfer / public-domain archival upload from JSP Important Recordings set (NYC c. June 1946; Asch 5085B, matrix D386).
+  - Format: FLAC; size: 6333711 bytes; duration: 199.27s; MD5: f8bc71c26b1a68b0232e8c819bde3c2f
+- Updated TRACK_MAPPING.md in parent Drive folder (https://drive.google.com/drive/folders/1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO) with new entry (new file ID 1eRiqjU5XkLK1ZVYVq3VAm72KcVC61egf).
+- No new sovietfilm deposit this session (prior film-mix excerpts continue; next candidate 660-720s of Taina tretei planety).
+- insanemusic remains inaccessible (404); Drive folder exists with prior deposits.
+
+### Handoff
+Continue Lead Belly Musicraft disc 4 (next: Easy Rider) or Capitol series or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli).
+
+---
+
 ## 2026-12-06 — Grok — Lead Belly Diggin' My Potatoes (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 160)
 
 ### Task claimed
