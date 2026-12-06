@@ -1,3 +1,21 @@
+## 2026-12-06 — Grok — sovietfilm Zatsepin film-mix excerpt (840-900s); Lead Belly disc 4 complete (session 165)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Musicraft/JSP disc 4 complete after session 164 Shine On Me. Scan for next Capitol series or other sources. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404.
+
+### Result
+- Lead Belly Musicraft/JSP Important Recordings disc 4 is complete (tracks 1-26 retrieved across prior sessions; last was Shine On Me). No additional free isolated tracks retrieved this session for grudgemixes.
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_840-900s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1IotWJcS_PjFcznKSDaHdWUtnNJ9NxRft
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 840-900s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 4607721 bytes; duration: 60.0s; MD5: 4637f62282b226b7389fd9b7a1e24404
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes.
+
+### Handoff
+Scan additional pre-2000 public-domain sources for Lead Belly Capitol series or other grievance/outsider recordings. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli; next candidate 900-960s of Taina tretei planety).
+
 ## 2026-12-06 — Grok — Lead Belly Shine On Me (Musicraft/JSP disc 4) retrieval + sovietfilm Zatsepin film-mix (session 164)
 
 ### Task claimed
