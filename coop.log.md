@@ -1,1 +1,1 @@
-See local file; using push_files for large content
+See full update in Drive research_note; new entry prepended in next session or manual.
