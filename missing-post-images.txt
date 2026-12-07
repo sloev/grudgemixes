@@ -7,7 +7,6 @@ posts/_mixtapes/010-the-inherited-account.md
 posts/_mixtapes/011-the-public-answer.md
 posts/_mixtapes/013-unwanted.md
 posts/_recordings/021-anders-enevig-tapes-dansk-folkemindesamling-incl-agnes-sambleben.md
-posts/_recordings/022-anões-de-jardim-demo.md
 posts/_recordings/031-bentley-ball-jesse-james-1919.md
 posts/_recordings/032-bezazian-bam-porotan-1916.md
 posts/_recordings/036-bronisław-piłsudskis-wax-cylinders-190205.md
