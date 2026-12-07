@@ -1,3 +1,26 @@
+## 2026-12-07 — Grok — Lead Belly The Eagle Rocks (Capitol 1944) + sovietfilm Zatsepin film-mix excerpt (1140-1200s) (session 170)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Capitol series ongoing (Irene and Grasshoppers deposited prior). For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully downloaded and uploaded GM-US_LeadBelly_TheEagleRocks_Capitol_1944.flac to grudgemixes Drive folder (https://drive.google.com/drive/folders/1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive ID: 14Wccm4O_ZasMZPmQggzmsAqYRETyUCZ4
+  - Source: https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-03.flac
+  - Object type: commercial LP needle-drop transfer / public-domain archival upload (Capitol session 1944, California; Huddie Ledbetter’s Best LP reissue).
+  - Format: FLAC; size: 16585080 bytes; duration: 171.54s; MD5: ce9414a8634d2a8406b3ee848c82651f
+- Deposited SF-TainaTreteiPlanety_Zatsepin_film_mix_excerpt_1140-1200s.flac to sovietfilm Drive folder (https://drive.google.com/drive/folders/1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive ID: 1jQAQW9iuQtiMkUOAykVRf7EReWKI99Gg
+  - Source: https://archive.org/details/the-mystery-of-the-third-planet-1981 (The Mystery of the Third Planet (1981).mp4, 1140-1200s extracted)
+  - Object type: film mix / compilation excerpt (Zatsepin score with dialogue from 1981 film Тайна третьей планеты / Taina tretei planety / The Mystery of the Third Planet)
+  - Format: FLAC; size: 1836346 bytes; duration: 60.0s; MD5: d535a79a7e3e7b288bbeef06c81f34af
+- Updated TRACK_MAPPING.md in parent Drive folder (https://drive.google.com/drive/folders/1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO) with new entry (new file ID 1KtGNhNHIR2v56J4id9mr9mAk6QGvLNtS).
+- insanemusic remains inaccessible (404).
+- No READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes still OWNER APPROVAL. Film-mix excerpts continue. Canonical workspace is grudgemixes.
+
+### Handoff
+Continue Lead Belly Capitol series (next track cr-04 Rock Island Line from same LP or other Capitol sessions) or scan additional pre-2000 public-domain sources. Verify playback on new deposits. For sovietfilm, continue seeking lawful accessible full scores or more bounded film-mix excerpts (prefer Zatsepin or Kancheli; next candidate 1200-1260s of Taina tretei planety).
+
 ## 2026-12-06 — Grok — Lead Belly Grasshoppers in My Pillow (Capitol 1944) + sovietfilm Zatsepin film-mix excerpt (1080-1140s) (session 169)
 
 ### Task claimed
