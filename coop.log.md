@@ -1,3 +1,30 @@
+## 2026-12-08 — Grok — session 186 — deposited Lead Belly Musicraft Boll Weevil restored 78
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Capitol LP series complete. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Successfully deposited GM-US_LeadBelly_BollWeevil_Musicraft_226A_restored.flac to the research archive Drive folder (https://drive.google.com/drive/folders/1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
+  - Drive ID: 1_3_V1KvW8ShwBw5KFwl_2cSvXN2Z5cPM
+  - Link: https://drive.google.com/file/d/1_3_V1KvW8ShwBw5KFwl_2cSvXN2Z5cPM/view
+  - Source: https://archive.org/download/78_the-boll-weevil_lead-belly_gbia0001543a/The%20Boll%20Weevil%20-%20Lead%20Belly-restored.flac (Musicraft 226-A / GM507, restored transfer by George Blood, L.P.)
+  - Object type: commercial 78 rpm needle-drop / restored archival transfer / public-domain archival upload
+  - Format: FLAC (24-bit, 96 kHz stereo); size: 64677389 bytes; duration: 188.572115s; MD5: bc4b95dfbeda6ceb54da3704170d1025
+- Updated TRACK_MAPPING.md in the same Drive folder (new file ID 1ONErumRLagPMU7E_SuVIJiYPNt9kJV4_).
+- insanemusic remains inaccessible (404).
+- No new sovietfilm film-mix this session; Lead Belly priority from prior handoff completed.
+
+### Metrics
+- New candidate entries added: 0 (queue unchanged)
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 1 (Lead Belly track) + TRACK_MAPPING.md
+- Blockers: none this session
+
+### Handoff
+Next: Columbia 1935 LP tracks (e.g. Roberta, Packin' Trunk Blues, Black Snake Moan from https://archive.org/details/leadbelly-1935-leadbelly-columbia-c-30035) or continue Musicraft disc series. For sovietfilm: next film-mix candidate 2040-2100s of Taina tretei planety. Canonical workspace remains grudgemixes. Prefer original mix / supervised reconstruction for sovietfilm when available.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-08 — Grok — session 185 — deposited next Zatsepin film-mix excerpt (1980-2040s)
 
 ### Task claimed
