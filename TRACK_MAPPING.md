@@ -1,3 +1,11 @@
+## Session 210 — deposited Lead Belly Death Letter Blues (Part I); Kin-dza-dza 540-600s extract blocked
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Death Letter Blues (Part I) | Lead Belly | Columbia C 30035, side B track 1, 1935 sessions, needle-drop | GM-US_LeadBelly_DeathLetterBlues_PartI_Columbia_C30035.flac | 1RR2Ki2QV0YspPruECDGXF-wjzi5r-1Ea | 17229416 | 185.480458 | 07e75eb4113f1c01b107c762cd4101ef | session 210; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-01.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-09 session 210. Prior mappings below.
+
 ## Session 209 — extracted Kin-dza-dza 480-540s + Lead Belly Baby Don't You Love Me No More (Drive deposit blocked)
 
 | Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
