@@ -1,3 +1,12 @@
+## Session 208 — extracted Kin-dza-dza 420-480s + Lead Belly Alberta (Drive deposit blocked)
+
+| Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|-------------------------|--------------|--------------|-----|-------|
+| Film mix excerpt 420-480s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA stream + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_420-480s.flac | 2498188 | 60.000000 | 461b5b6237fbf69937640b3e9503e20e | session 208; source https://archive.org/details/kin-dza-dza (mp4 seconds 420-480 via ffmpeg range; film ~7965s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; **not deposited** — artifacts FUSE I/O error (same barrier as sessions 203/205) |
+| Alberta | Lead Belly | Columbia C 30035, side A track 7, 1935 sessions, needle-drop | GM-US_LeadBelly_Alberta_Columbia_C30035.flac | 17665539 | 193.010646 | 3b5338103dd1731a664e65dcb444b0a0 | session 208; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20A%20%28BLP%29-cr-07.flac ; 24-bit mono ~48 kHz FLAC; **not deposited** — same barrier |
+
+Updated 2026-12-09 session 208. Prior mappings below.
+
 ## Session 207 — deposited Kin-dza-dza 360-420s + Lead Belly Black Snake Moan
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
