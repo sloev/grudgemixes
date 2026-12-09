@@ -1,3 +1,12 @@
+## Session 207 — deposited Kin-dza-dza 360-420s + Lead Belly Black Snake Moan
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 360-420s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_360-420s.flac | 1mP9ItqPA6zfJIBHjyjtVrOakt7OAIS6M | 2511713 | 60.000000 | 7de8534f9c4bc2e80082f8c0e81b57d9 | session 207; source https://archive.org/details/kin-dza-dza (mp4 seconds 360-420 via local download + ffmpeg; film ~7965s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC |
+| Black Snake Moan | Lead Belly | Columbia C 30035, side A track 6, 1935 sessions, needle-drop | GM-US_LeadBelly_BlackSnakeMoan_Columbia_C30035.flac | 13z9qHALzUiFDOww7vdcaOwepzWXjgfQG | 17945765 | 196.302583 | 5ffb1bd85dbe913b47f4f9e74f147a87 | session 207; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20A%20%28BLP%29-cr-06.flac ; 24-bit mono ~48 kHz FLAC needle-drop |
+
+Updated 2026-12-09 session 207. Prior mappings below.
+
 ## Session 206 — deposited Kin-dza-dza 300-360s + Lead Belly You Can't Lose Me, Charlie
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
