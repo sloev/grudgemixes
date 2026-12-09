@@ -1,3 +1,12 @@
+## Session 205 — extracted Kin-dza-dza 240-300s + Lead Belly Packin' Trunk Blues (Drive deposit blocked)
+
+| Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|-------------------------|--------------|--------------|-----|-------|
+| Film mix excerpt 240-300s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA stream + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_240-300s.flac | 4261434 | 60.000000 | 1a4a8b1f9e6990104c227b97dfde855f | session 205; source https://archive.org/details/kin-dza-dza (mp4 seconds 240-300 via ffmpeg range; film ~7965s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; **not deposited** — artifacts FUSE I/O error (same barrier as session 203) |
+| Packin' Trunk Blues | Lead Belly | Columbia C 30035, side A track 3, 1935 sessions, needle-drop | GM-US_LeadBelly_PackinTrunkBlues_Columbia_C30035.flac | 16377318 | 180.115229 | 05f322e77ccd4be3cb48371369079693 | session 205; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20A%20%28BLP%29-cr-03.flac ; 24-bit mono ~48 kHz FLAC; **not deposited** — same barrier |
+
+Updated 2026-12-09 session 205. Prior mappings below.
+
 ## Session 204 — deposited Lead Belly Roberta Part II + Kin-dza-dza 180-240s
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
