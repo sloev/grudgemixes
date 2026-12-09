@@ -1,3 +1,12 @@
+## Session 204 — deposited Lead Belly Roberta Part II + Kin-dza-dza 180-240s
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Roberta (Part II) | Lead Belly | Columbia C 30035, side A track 2, 1935 sessions, needle-drop | GM-US_LeadBelly_Roberta_PartII_Columbia_C30035.flac | 1SF-Pv5Fa2FYiPIr1BGXHnxpiJkCZTM_l | 17590343 | 188.943188 | 60cd554501bafc283ff71577c3f628d7 | session 204; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20A%20%28BLP%29-cr-02.flac ; 24-bit mono ~48 kHz FLAC needle-drop |
+| Film mix excerpt 180-240s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_180-240s.flac | 178QbpdphUEHmqmRpJ_yjZOy27ItwlETI | 2990445 | 60.000000 | 5d174f6a2899c2404fbf57549411da76 | session 204; source https://archive.org/details/kin-dza-dza (mp4 seconds 180-240 via local download + ffmpeg; film ~7965s); object type: film mix / compilation excerpt |
+
+Updated 2026-12-09 session 204. Prior mappings below.
+
 ## Session 203 — extracted, Drive deposit blocked (artifacts mount failure)
 
 | Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
