@@ -1,3 +1,31 @@
+## 2026-12-09 — Grok — session 212 — deposited Kin-dza-dza 600-660s film-mix excerpt
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. Capitol LP series complete; Columbia C 30035 side B track 1 deposited session 210. For sovietfilm: deposit at least one verified soundtrack asset (film mix excerpt) into priority folder. Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol and evidence rules.
+
+### Result
+- **Deposited and verified** SF-KinDzaDza_Kancheli_film_mix_excerpt_600-660s.flac into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 1zBHAZ4N-cAmPCqA0JDQAzwPerXgA9v8B
+  - Link: https://drive.google.com/file/d/1zBHAZ4N-cAmPCqA0JDQAzwPerXgA9v8B/view
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload, seconds 600-660 extracted via local full download + ffmpeg; film duration ~7972s)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1203289 bytes; duration: 60.000000s; MD5: 3c8b5b43c13c41dd7c5c843bd7513891
+- Overcame prior remote ffmpeg segfault by full local download of the 737 MB MP4 then range extract.
+- Reconfirmed: no READY FOR DRIVE free isolated full tracks for sovietfilm; paid routes (Olympia OCD 608 / Presto MKM197, 2016 digital, 2022 reconstruction) remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+- Prior session 211 extracts (540-600s + Death Letter Blues Part II) still pending deposit if FUSE barrier was session-specific; this session's upload path succeeded via /workspace/artifacts.
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 1 (Kin-dza-dza 600-660s film-mix excerpt to sovietfilm)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 660-720s (or music-heavy sections if identifiable by listening notes). Next Lead Belly: Columbia C 30035 side B track 03 or subsequent from same IA item; deposit pending Part II from session 211 if still outstanding. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-09 — Grok — session 211 — verified Kin-dza-dza 540-600s film-mix + Lead Belly Death Letter Blues Part II (Drive deposit blocked by artifacts FUSE)
 
 ### Task claimed
