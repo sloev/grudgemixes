@@ -1,3 +1,17 @@
+## Lead Belly Columbia 1935 LP addition (session 202)
+
+| Title | Performer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|-----------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Bull Cow | Lead Belly | Columbia C 30035, side B track 8, 1935 sessions, needle-drop | GM-US_LeadBelly_BullCow_Columbia_C30035.flac | 1IpLAqZskv8OlD5RkiqcCFanbYi8eCT5j | 15357531 | 170.696958 | d557be40aa6a0545e88493986f71c424 | session 202; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-08.flac ; 24-bit mono ~48 kHz FLAC needle-drop |
+
+## Sovietfilm Kancheli film-mix excerpt (session 202)
+
+| Title | Composer/Film | Object type | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|---------------|-------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 0-60s | Giya Kancheli / Кин-дза-дза! (1986) | film mix / compilation excerpt | SF-KinDzaDza_Kancheli_film_mix_excerpt_0-60s.flac | 1cXQrswHoqWE-iOKus46DCtcEo7Avgz21 | 1823034 | 60.000000 | daa175e52d473183a9be9ef17e9b4c90 | session 202; source https://archive.org/details/kin-dza-dza (Kin-dza-dza! (English subs) (1986).mp4 seconds 0-60 via ffmpeg; film duration ~7965s) |
+
+Updated 2026-12-09 session 202. Prior mappings in earlier TRACK_MAPPING.md files in Drive research archive.
+
 ## Lead Belly Columbia 1935 LP addition (session 201)
 
 | Title | Performer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
