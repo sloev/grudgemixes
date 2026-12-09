@@ -1,3 +1,12 @@
+## Session 209 — extracted Kin-dza-dza 480-540s + Lead Belly Baby Don't You Love Me No More (Drive deposit blocked)
+
+| Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|-------------------------|--------------|--------------|-----|-------|
+| Film mix excerpt 480-540s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA stream + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_480-540s.flac | 2704574 | 60.000000 | db77a231035b9373e02eaed7d6952765 | session 209; source https://archive.org/details/kin-dza-dza (mp4 seconds 480-540 via ffmpeg range; film ~7965s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; **not deposited** — artifacts FUSE I/O error (same barrier as sessions 203/205/208) |
+| Baby Don't You Love Me No More | Lead Belly | Columbia C 30035, side A track 8, 1935 sessions, needle-drop | GM-US_LeadBelly_BabyDontYouLoveMeNoMore_Columbia_C30035.flac | 16552389 | 180.704146 | 7ffbabc9b206d3f8c7aff478b4b3a3c8 | session 209; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20A%20%28BLP%29-cr-08.flac ; 24-bit mono ~48 kHz FLAC; **not deposited** — same barrier |
+
+Updated 2026-12-09 session 209. Prior mappings below.
+
 ## Session 208 — extracted Kin-dza-dza 420-480s + Lead Belly Alberta (Drive deposit blocked)
 
 | Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
