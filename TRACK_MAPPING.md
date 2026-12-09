@@ -1,3 +1,11 @@
+## Session 212 — deposited Kin-dza-dza 600-660s film-mix excerpt
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 600-660s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_600-660s.flac | 1zBHAZ4N-cAmPCqA0JDQAzwPerXgA9v8B | 1203289 | 60.000000 | 3c8b5b43c13c41dd7c5c843bd7513891 | session 212; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 600-660 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+
+Updated 2026-12-09 session 212. Prior mappings below.
+
 ## Session 211 — verified Kin-dza-dza 540-600s + Lead Belly Death Letter Blues Part II (Drive deposit blocked)
 
 | Title | Performer/Composer | Recording details | Proposed Drive filename | Size (bytes) | Duration (s) | MD5 | Notes |
