@@ -1,3 +1,35 @@
+## 2026-12-10 — Grok — session 214 — deposited Kin-dza-dza 720-780s film-mix excerpt + Lead Belly Red River
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. For sovietfilm (priority equal to research): deposit at least one verified soundtrack asset into sovietfilm Drive folder. Prefer Kancheli (Кин-дза-дза!). Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol, evidence rules, and object-type distinctions.
+
+### Result
+- **Deposited and verified** SF-KinDzaDza_Kancheli_film_mix_excerpt_720-780s.flac into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 1uK2mSJUV0-PA0SEFXajiJBU_7k11xrgV
+  - Link: https://drive.google.com/file/d/1uK2mSJUV0-PA0SEFXajiJBU_7k11xrgV/view
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload, seconds 720-780 extracted via local full download + ffmpeg; film duration ~7972s / 02:12:52)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1289187 bytes; duration: 60.000000s; MD5: bda7dd779bceb495daf54d7c8069d50f
+- **Deposited and verified** GM-US_LeadBelly_RedRiver_Columbia_C30035.flac into grudgemixes Drive folder (1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive file ID: 1S9-kv-dwVp7wShH3c0vWtyF6VPXw2cJ8
+  - Link: https://drive.google.com/file/d/1S9-kv-dwVp7wShH3c0vWtyF6VPXw2cJ8/view
+  - Source: https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-04.flac (Columbia C 30035, side B track 4, 1935 sessions, needle-drop; Red River)
+  - Object type: commercial LP needle-drop / archival transfer / public-domain archival upload
+  - Format: FLAC (24-bit mono ~48 kHz); size: 17073756 bytes; duration: 185.797104s; MD5: e3f6f775c3d9be4284f2032c965394df
+- Reconfirmed: no newly identified free lawful direct-download routes for isolated original or supervised-reconstruction Kancheli/Zatsepin tracks. Paid routes remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 2 (Kin-dza-dza 720-780s to sovietfilm; Lead Belly Red River to grudgemixes)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 780-840s (or music-heavy sections if identifiable by listening notes). Next Lead Belly: Columbia C 30035 side B track 5 (Blind Lemon) or subsequent from same IA item. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Deposit any still-outstanding pending extracts from prior FUSE-blocked sessions if upload path remains stable.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-10 — Grok — session 213 — deposited Kin-dza-dza 660-720s film-mix excerpt + Lead Belly Kansas City Papa
 
 ### Task claimed
