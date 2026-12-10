@@ -1,3 +1,12 @@
+## Session 216 — deposited Kin-dza-dza 780-840s film-mix excerpt + Lead Belly Blind Lemon
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 780-840s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_780-840s.flac | 1PcvgZoge9bWBqPI7Am27Exzo44tuDVcU | 1199912 | 60.000000 | e6019900c6e8bd3f0b850f7f5b8a87b5 | session 216; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 780-840 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Blind Lemon | Lead Belly | Columbia C 30035, side B track 5, 1935 sessions, needle-drop | GM-US_LeadBelly_BlindLemon_Columbia_C30035.flac | 19P8uVsX-cjRD4vgG1590oXDoqUSZL1Se | 17446031 | 190.611729 | adb02deb5d9e74df074343814cb5c63d | session 216; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-05.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-10 session 216. Prior mappings below.
+
 ## Session 214 — deposited Kin-dza-dza 720-780s film-mix excerpt + Lead Belly Red River
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
