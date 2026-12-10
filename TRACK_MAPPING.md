@@ -1,3 +1,12 @@
+## Session 222 — deposited Kin-dza-dza 1080-1140s film-mix excerpt + Lead Belly Ella Speed
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1080-1140s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1080-1140s.flac | 1VfKlVl8g6ooMdywLqzMnkxSlAcLm5qrP | 1264322 | 60.000000 | 30af8d11367d576fd44a367aa9417366 | session 222; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1080-1140 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Ella Speed | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track ~5 | GM-US_LeadBelly_EllaSpeed_Capitol_T1821.flac | 1r6tqQJwB8nm26kebDeSWkK_33Edh4Bwv | 16929505 | 169.850979 | db35ddab9ec625fe0908cbdd96b5b8f2 | session 222; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-05.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-10 session 222. Prior mappings below.
+
 ## Session 221 — deposited Kin-dza-dza 1020-1080s film-mix excerpt + Lead Belly Backwater Blues
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
