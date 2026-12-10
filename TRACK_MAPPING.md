@@ -1,3 +1,12 @@
+## Session 226 — deposited Kin-dza-dza 1320-1380s film-mix excerpt + Lead Belly Sweet Mary Blues
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1320-1380s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1320-1380s.flac | 1m3XKlMh_n0jYCVUY3ELTcvlf_piEF5rA | 1237661 | 60.000000 | 25aaec81583ec3ad18126f04e8d5cf2e | session 226; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1320-1380 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Sweet Mary Blues | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track 11 | GM-US_LeadBelly_SweetMaryBlues_Capitol_T1821.flac | 1jAdqkl-0p0y6Ps9WBPaTT5ATxnCQOFOD | 17359927 | 182.391354 | ad2e5b69633ff50a315412e290afc570 | session 226; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-11.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 226. Prior mappings below.
+
 ## Session 225 — deposited Kin-dza-dza 1260-1320s film-mix excerpt + Lead Belly Western Plain
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
