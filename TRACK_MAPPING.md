@@ -1,3 +1,11 @@
+## Session 220 — deposited Lead Belly Take This Hammer (Capitol T 1821)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Take This Hammer | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track ~7 | GM-US_LeadBelly_TakeThisHammer_Capitol_T1821.flac | 1Ez6j1qPHiPu2z_zC4LyJCCRdxiSZGZTe | 17684518 | 178.176083 | 5b5be2329b9813f51fab32edf99e3d14 | session 220; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-07.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive. Note: parallel session 219 already deposited Kin-dza-dza 960-1020s (same MD5) and Bull Cow; duplicate Kin-dza-dza upload trashed. |
+
+Updated 2026-12-10 session 220. Prior mappings below.
+
 ## Session 219 — deposited Kin-dza-dza 960-1020s film-mix excerpt + Lead Belly Bull Cow
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
@@ -6,21 +14,3 @@
 | Bull Cow | Lead Belly | Columbia C 30035, side B track 8, 1935 sessions, needle-drop | GM-US_LeadBelly_BullCow_Columbia_C30035.flac | 1czBZjgx800QdDfh7oJdTGyi7rkYAvil7 | 15357531 | 170.696958 | d557be40aa6a0545e88493986f71c424 | session 219; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-08.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
 
 Updated 2026-12-10 session 219. Prior mappings below.
-
-## Session 218 — deposited Kin-dza-dza 900-960s film-mix excerpt + Lead Belly Match Box Blues
-
-| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
-|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
-| Film mix excerpt 900-960s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_900-960s.flac | 1uQ1j4ih7qfOubrfkz1x6a-jaqz7q69Wi | 1321877 | 60.000000 | eedd92d326b454aae44223672675595a | session 218; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 900-960 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
-| Match Box Blues | Lead Belly | Columbia C 30035, side B track 7, 1935 sessions, needle-drop | GM-US_LeadBelly_MatchBoxBlues_Columbia_C30035.flac | 1w03ykiAYGYUYN9f2_fSkSaNiz5MmKHdU | 17457988 | 188.338375 | 65ba95ef2f667b9c3f92138d0c055af4 | session 218; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-07.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
-
-Updated 2026-12-10 session 218. Prior mappings below.
-
-## Session 217 — deposited Kin-dza-dza 840-900s film-mix excerpt + Lead Belly Mister Tom Hughes's Town
-
-| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
-|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
-| Film mix excerpt 840-900s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_840-900s.flac | 1Ste19fLsKhdxHD-GR_0tFSPeetHqImdc | 1285289 | 60.000000 | 7537f053c83a58478d30858fb8ff0410 | session 217; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 840-900 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
-| Mister Tom Hughes's Town | Lead Belly | Columbia C 30035, side B track 6, 1935 sessions, needle-drop | GM-US_LeadBelly_MisterTomHughesTown_Columbia_C30035.flac | 14pjXVWUjaei9rSOh4c6Ed6KnG6bZdXLQ | 17393528 | 189.312667 | 6fb9301e225cb7fae9ca054e4d029c14 | session 217; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-06.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
-
-Updated 2026-12-10 session 217. Prior mappings below.
