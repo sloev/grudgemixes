@@ -1,3 +1,37 @@
+## 2026-12-10 — Grok — session 225 — deposited Kin-dza-dza 1260-1320s film-mix excerpt + Lead Belly Western Plain (Capitol T 1821)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. For sovietfilm (priority equal to research): deposit at least one verified soundtrack asset into sovietfilm Drive folder. Prefer Kancheli (Кин-дза-дза!). Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol, evidence rules, and object-type distinctions. Aim for coverage.
+
+### Result
+- **Deposited and verified** SF-KinDzaDza_Kancheli_film_mix_excerpt_1260-1320s.flac into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 1jD_w7JHtmnKfgUWg9MwUyu2vMIOhLt7L
+  - Link: https://drive.google.com/file/d/1jD_w7JHtmnKfgUWg9MwUyu2vMIOhLt7L/view
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload, seconds 1260-1320 extracted via local full download + ffmpeg; film duration ~7972s / 02:12:52)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1222996 bytes; duration: 60.000000s; MD5: c0be06b62d771bfa505b8f2fec9c1b5f
+- **Deposited and verified** GM-US_LeadBelly_WesternPlain_Capitol_T1821.flac into grudgemixes Drive folder (1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive file ID: 1IwN1r2EEEOifSCqB2enoFRi0P_j-SMjN
+  - Link: https://drive.google.com/file/d/1IwN1r2EEEOifSCqB2enoFRi0P_j-SMjN/view
+  - Source: https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-10.flac (Capitol T 1821, 1962 release of 1944 sessions, needle-drop; Western Plain)
+  - Object type: commercial LP needle-drop / archival transfer / public-domain archival upload
+  - Format: FLAC (24-bit mono ~48 kHz); size: 16111600 bytes; duration: 167.743354s; MD5: a8ee5bc0e881be6fb8f5d0c090d5454d
+- Updated TRACK_MAPPING.md.
+- Reconfirmed: no newly identified free lawful direct-download routes for isolated original or supervised-reconstruction Kancheli/Zatsepin tracks. Paid routes remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+- Full local download of the 738 MB MP4 then range extract succeeded.
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 2 (Kin-dza-dza 1260-1320s to sovietfilm; Lead Belly Western Plain to grudgemixes)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 1320-1380s. Continue Capitol T 1821 series (e.g. next tracks after Western Plain / cr-11 onward) or other IA Lead Belly / outsider items. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-10 — Grok — session 224 — deposited Kin-dza-dza 1200-1260s film-mix excerpt + Lead Belly Eagle Rock Rag (Capitol T 1821)
 
 ### Task claimed
