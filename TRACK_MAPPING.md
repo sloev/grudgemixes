@@ -1,3 +1,12 @@
+## Session 223 — deposited Kin-dza-dza 1140-1200s film-mix excerpt + Lead Belly Tell Me, Baby
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1140-1200s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1140-1200s.flac | 1UL819x8gIxTQ7skPOqfDr8CMbCpdGIqd | 1239040 | 60.000000 | ea53df864400006713e5bb7589d175d2 | session 223; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1140-1200 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Tell Me, Baby | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track 08 | GM-US_LeadBelly_TellMeBaby_Capitol_T1821.flac | 1OeL1hSE1HNnsiETJs5P_n8600J0bo25A | 18246160 | 182.461604 | 3a40fa25c17fd4676ad0c0d0653dfb73 | session 223; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-08.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-10 session 223. Prior mappings below.
+
 ## Session 222 — deposited Kin-dza-dza 1080-1140s film-mix excerpt + Lead Belly Ella Speed
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
