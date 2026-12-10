@@ -1,3 +1,12 @@
+## Session 221 — deposited Kin-dza-dza 1020-1080s film-mix excerpt + Lead Belly Backwater Blues
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1020-1080s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1020-1080s.flac | 1othveaisilYvil3WfeNugc1iXXDAPWJ8 | 3304182 | 60.000000 | 0a6acb3c2db83b05a4be9dad443e333b | session 221; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1020-1080 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Backwater Blues | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track ~6 | GM-US_LeadBelly_BackwaterBlues_Capitol_T1821.flac | 1pOnB4Zs5U-TH1O4SMXPKbFNrTMXTHo-9 | 18184511 | 184.311625 | e984afb0588c52cfe2bec9e2bd45ac4d | session 221; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-06.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-10 session 221. Prior mappings below.
+
 ## Session 220 — deposited Lead Belly Take This Hammer (Capitol T 1821)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
