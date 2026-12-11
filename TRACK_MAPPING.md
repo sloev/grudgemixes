@@ -1,3 +1,12 @@
+## Session 235 — deposited Kin-dza-dza 1800-1860s film-mix excerpt + Lead Belly Mister Tom Hughes's Town (Columbia C 30035)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1800-1860s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1800-1860s.flac | 1v_E69Qu2kjCe-IxCW8q42D9Rlr55g2Zw | 1334228 | 60.000000 | b9409b092781dd09f38f99290d5fbe7a | session 235; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1800-1860 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Mister Tom Hughes's Town | Lead Belly | Columbia C 30035 (1935 sessions), needle-drop, side B track 6 | GM-US_LeadBelly_MisterTomHughesTown_Columbia_C30035.flac | 1qbYIYqDUvUv97o_saUNelNZSoXEVEw54 | 17393528 | 189.312667 | 6fb9301e225cb7fae9ca054e4d029c14 | session 235; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-06.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 235. Prior mappings below.
+
 ## Session 234 — deposited Kin-dza-dza 1740-1800s film-mix excerpt + Lead Belly Blind Lemon (Columbia C 30035)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
