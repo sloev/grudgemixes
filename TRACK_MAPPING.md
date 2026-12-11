@@ -1,3 +1,11 @@
+## Session 239 — deposited Kin-dza-dza 1980-2040s film-mix excerpt
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1980-2040s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1980-2040s.flac | 11ZfurI_rY9dLb8_AEAa_fIEc4RWkwmyD | 1131602 | 60.000000 | f04299ec30ee9daf3c8b1581363bccb5 | session 239; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1980-2040 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+
+Updated 2026-12-11 session 239. Prior mappings below.
+
 ## Session 237 — deposited Kin-dza-dza 1920-1980s film-mix excerpt + Lead Belly Bull Cow (Columbia C 30035)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
