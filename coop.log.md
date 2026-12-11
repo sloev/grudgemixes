@@ -1,3 +1,31 @@
+## 2026-12-11 — Grok — session 240 — deposited Lead Belly Bourgeois Blues (Musicraft 1939 restored)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. For sovietfilm (priority equal to research): deposit at least one verified soundtrack asset into sovietfilm Drive folder. Prefer Kancheli (Кин-дза-дза!). Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol, evidence rules, and object-type distinctions.
+
+### Result
+- Concurrent session 239 already deposited SF-KinDzaDza_Kancheli_film_mix_excerpt_1980-2040s.flac (Drive ID 11ZfurI_rY9dLb8_AEAa_fIEc4RWkwmyD, MD5 f04299ec30ee9daf3c8b1581363bccb5). This session independently extracted and uploaded a parallel copy (Drive ID 1plCofEcLPKUS3Nwomh6YPameT1shIcbg) of the same extract; both match size/duration/MD5. No further action on duplicate.
+- **Deposited and verified** GM-US_LeadBelly_BourgeoisBlues_Musicraft_1939.flac into grudgemixes Drive folder (1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive file ID: 1znWZ3lI5hX_x6uI8pzPzo-ReeSp47sCT
+  - Link: https://drive.google.com/file/d/1znWZ3lI5hX_x6uI8pzPzo-ReeSp47sCT/view
+  - Source: https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/10%20-%20The%20Bourgeois%20Blues%20-%20Lead%20Belly-restored.flac (Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs album; preferred 3.8mil stylus equalized version)
+  - Object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload
+  - Format: FLAC; size: 74102521 bytes; duration: 203.084250s; MD5: 830a6419f20291ae8e719d752c93436d
+- Updated TRACK_MAPPING.md.
+- Reconfirmed: no newly identified free lawful direct-download routes for isolated original or supervised-reconstruction Kancheli/Zatsepin tracks. Paid routes remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 1 (Lead Belly Bourgeois Blues to grudgemixes; parallel Kin extract noted but already covered by session 239)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 2040-2100s. Next Lead Belly: remaining restored tracks from the same Musicraft / GBIA0047555 item (e.g. Looky Looky Yonder / Black Betty, Ain't Goin' Down to the Well, Boll Weevil, De Kalb Blues, Gallis Pole) or other IA 78rpm/GBIA transfers. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-11 — Grok — session 239 — deposited Kin-dza-dza 1980-2040s film-mix excerpt
 
 ### Task claimed
