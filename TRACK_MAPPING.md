@@ -1,3 +1,12 @@
+## Session 227 — deposited Kin-dza-dza 1380-1440s film-mix excerpt + Lead Belly On A Christmas Day
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1380-1440s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1380-1440s.flac | 1w8l0YnBhCmSlqOfLt_e3X8C3MwP7WTuW | 1372738 | 60.000000 | 30f8b24f56d12348b96a23b407284970 | session 227; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1380-1440 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| On A Christmas Day | Lead Belly | Capitol T 1821 (1962 release of 1944 sessions), needle-drop, track 12 | GM-US_LeadBelly_OnAChristmasDay_Capitol_T1821.flac | 1hS-ErCHOGsoJY9D7os3Lp8dU8voZwHnS | 17353988 | 177.857687 | 2b687f8bad63dc136a721df5be17d7b3 | session 227; source https://archive.org/download/leadbelly-1944-huddie-ledbetters-best.-his-guitar-his-voice-his-piano/Leadbelly%20%281944%29%20-%20Huddie%20Ledbetter%E2%80%99s%20Best.%20.%20.%20His%20Guitar%2C%20His%20Voice%2C%20His%20Piano%20Capitol%20release%201962%20%28BLP%29-cr-12.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 227. Prior mappings below.
+
 ## Session 226 — deposited Kin-dza-dza 1320-1380s film-mix excerpt + Lead Belly Sweet Mary Blues
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
