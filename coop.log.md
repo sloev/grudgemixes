@@ -1,3 +1,31 @@
+## 2026-12-11 — Grok — session 239 — deposited Kin-dza-dza 1980-2040s film-mix excerpt
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. For sovietfilm (priority equal to research): deposit at least one verified soundtrack asset into sovietfilm Drive folder. Prefer Kancheli (Кин-дза-дза!). Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol, evidence rules, and object-type distinctions.
+
+### Result
+- **Deposited and verified** SF-KinDzaDza_Kancheli_film_mix_excerpt_1980-2040s.flac into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 11ZfurI_rY9dLb8_AEAa_fIEc4RWkwmyD
+  - Link: https://drive.google.com/file/d/11ZfurI_rY9dLb8_AEAa_fIEc4RWkwmyD/view
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload, seconds 1980-2040 extracted via local full download + ffmpeg; film duration ~7972s / 02:12:52)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1131602 bytes; duration: 60.000000s; MD5: f04299ec30ee9daf3c8b1581363bccb5
+- Updated TRACK_MAPPING.md.
+- Reconfirmed: no newly identified free lawful direct-download routes for isolated original or supervised-reconstruction Kancheli/Zatsepin tracks. Paid routes remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+- Full local download of the ~737 MB MP4 then extract succeeded (HTTP seek had segfaulted).
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 1 (Kin-dza-dza 1980-2040s to sovietfilm)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 2040-2100s. Columbia C 30035 series complete for this LP (all 16 tracks deposited in recent sessions). Next: other IA Lead Belly / outsider items or additional Zatsepin/Kancheli film-mix excerpts. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-11 — Grok — session 238 — PARTIAL: Kin-dza-dza 1980-2040s extracted; Drive upload blocked
 
 ### Task claimed
