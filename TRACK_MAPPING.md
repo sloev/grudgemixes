@@ -1,3 +1,12 @@
+## Session 233 — deposited Kin-dza-dza 1680-1740s film-mix excerpt + Lead Belly Red River (Columbia C 30035)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 1680-1740s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_1680-1740s.flac | 16XfLYj7P1znjgd3vmdwRy20R0Z3GReEi | 1410096 | 60.000000 | dca7948396f260b8649aba514a264f81 | session 233; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 1680-1740 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Red River | Lead Belly | Columbia C 30035 (1935 sessions), needle-drop, side B track 4 | GM-US_LeadBelly_RedRiver_Columbia_C30035.flac | 1yjYqPbQopviU_EwEncG16cly8HPDpz4n | 17073756 | 185.797104 | e3f6f775c3d9be4284f2032c965394df | session 233; source https://archive.org/download/leadbelly-1935-leadbelly-columbia-c-30035/Leadbelly%20%281935%29%20-%20Leadbelly%20%28Columbia%2C%20C%2030035%29%2C%20side%20B%20%28BLP%29-cr-04.flac ; 24-bit mono ~48 kHz FLAC needle-drop; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 233. Prior mappings below.
+
 ## Session 232 — deposited Kin-dza-dza 1620-1680s film-mix excerpt + Lead Belly Kansas City Papa (Columbia C 30035)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
