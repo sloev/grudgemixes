@@ -1,3 +1,11 @@
+## Session 240 — deposited Lead Belly Bourgeois Blues (Musicraft 1939 restored)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| The Bourgeois Blues | Lead Belly | Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs (preferred 3.8mil stylus equalized) | GM-US_LeadBelly_BourgeoisBlues_Musicraft_1939.flac | 1znWZ3lI5hX_x6uI8pzPzo-ReeSp47sCT | 74102521 | 203.084250 | 830a6419f20291ae8e719d752c93436d | session 240; source https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/10%20-%20The%20Bourgeois%20Blues%20-%20Lead%20Belly-restored.flac ; object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 240. Prior mappings below.
+
 ## Session 239 — deposited Kin-dza-dza 1980-2040s film-mix excerpt
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
