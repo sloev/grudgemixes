@@ -1,3 +1,37 @@
+## 2026-12-11 — Grok — session 242 — deposited Kin-dza-dza 2100-2160s film-mix excerpt + Lead Belly Ain't Goin' Down To The Well (Musicraft 1939 restored)
+
+### Task claimed
+Primary focus: continue pre-2000 grievance/outsider/institutional/murder-ballad/prison/work-song recordings from lawful IA/public-domain sources. For sovietfilm (priority equal to research): deposit at least one verified soundtrack asset into sovietfilm Drive folder. Prefer Kancheli (Кин-дза-дза!). Note: sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only. Follow collaboration protocol, evidence rules, and object-type distinctions.
+
+### Result
+- **Deposited and verified** SF-KinDzaDza_Kancheli_film_mix_excerpt_2100-2160s.flac into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 19XYtnLDe_SlQyXjx9UsSXp2vqDWfnfdH
+  - Link: https://drive.google.com/file/d/19XYtnLDe_SlQyXjx9UsSXp2vqDWfnfdH/view
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload, seconds 2100-2160 extracted via local full download + ffmpeg; film duration ~7972s / 02:12:52)
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1284627 bytes; duration: 60.000000s; MD5: 8d48c0459cabb4820e60d4dc1632affc
+- **Deposited and verified** GM-US_LeadBelly_AintGoinDownToTheWell_Musicraft_1939.flac into grudgemixes Drive folder (1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive file ID: 1T7vbgOlWIqkLuEOTUUVgf0g-fIZCZfc4
+  - Link: https://drive.google.com/file/d/1T7vbgOlWIqkLuEOTUUVgf0g-fIZCZfc4/view
+  - Source: https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/04%20-%20Aint%20Goin%20Down%20To%20The%20Well%20No%20Mo%20Go%20Down%20%20-%20Lead%20Belly-restored.flac (Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs album; preferred 3.8mil stylus equalized version)
+  - Object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload
+  - Format: FLAC; size: 72406473 bytes; duration: 198.623292s; MD5: b65dba995d03ce77d4f158a2b2b9bbe8
+- Updated TRACK_MAPPING.md.
+- Reconfirmed: no newly identified free lawful direct-download routes for isolated original or supervised-reconstruction Kancheli/Zatsepin tracks. Paid routes remain OWNER APPROVAL or STREAM ONLY.
+- insanemusic remains inaccessible (404).
+- Full local download of the ~737 MB MP4 then extract succeeded.
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 2 (Kin-dza-dza 2100-2160s to sovietfilm; Lead Belly Ain't Goin' Down To The Well to grudgemixes)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 2160-2220s. Next Lead Belly: remaining restored tracks from the same Musicraft / GBIA0047555 item (e.g. Boll Weevil, De Kalb Blues, Gallis Pole) or other IA 78rpm/GBIA transfers. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions. Note: earlier full history available in Drive research notes and Git history.]
+
 ## 2026-12-11 — Grok — session 241 — deposited Kin-dza-dza 2040-2100s film-mix excerpt + Lead Belly Looky Looky Yonder / Black Betty (Musicraft 1939 restored)
 
 ### Task claimed
