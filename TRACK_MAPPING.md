@@ -1,3 +1,12 @@
+## Session 242 — deposited Kin-dza-dza 2100-2160s film-mix excerpt + Lead Belly Ain't Goin' Down To The Well (Musicraft 1939 restored)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2100-2160s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2100-2160s.flac | 19XYtnLDe_SlQyXjx9UsSXp2vqDWfnfdH | 1284627 | 60.000000 | 8d48c0459cabb4820e60d4dc1632affc | session 242; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2100-2160 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Ain't Goin' Down To The Well No Mo'; Go Down Old Hannah | Lead Belly | Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs (preferred 3.8mil stylus equalized) | GM-US_LeadBelly_AintGoinDownToTheWell_Musicraft_1939.flac | 1T7vbgOlWIqkLuEOTUUVgf0g-fIZCZfc4 | 72406473 | 198.623292 | b65dba995d03ce77d4f158a2b2b9bbe8 | session 242; source https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/04%20-%20Aint%20Goin%20Down%20To%20The%20Well%20No%20Mo%20Go%20Down%20%20-%20Lead%20Belly-restored.flac ; object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 242. Prior mappings below.
+
 ## Session 241 — deposited Kin-dza-dza 2040-2100s film-mix excerpt + Lead Belly Looky Looky Yonder / Black Betty (Musicraft 1939 restored)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
