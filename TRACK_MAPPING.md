@@ -1,3 +1,12 @@
+## Session 243 — deposited Kin-dza-dza 2160-2220s film-mix excerpt + Lead Belly The Boll Weevil (Musicraft 1939 restored)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2160-2220s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2160-2220s.flac | 1UH_HRL0nwLdNYQKjD6xdDr26bxSfWIbw | 1110507 | 60.000000 | d9ae361fa70e93c5292df6b8efa3c721 | session 243; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2160-2220 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| The Boll Weevil | Lead Belly | Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs (preferred 3.8mil stylus equalized) | GM-US_LeadBelly_BollWeevil_Musicraft_1939.flac | 1qeLmv9bX-VsV9tu-xiVm9Nx1RlbEUIo3 | 70645319 | 188.161760 | 2a0d7f82f6451f65d6ca28b29abf4f1a | session 243; source https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/07%20-%20The%20Boll%20Weevil%20-%20Lead%20Belly-restored.flac ; object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-12 session 243. Prior mappings below.
+
 ## Session 242 — deposited Kin-dza-dza 2100-2160s film-mix excerpt + Lead Belly Ain't Goin' Down To The Well (Musicraft 1939 restored)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
