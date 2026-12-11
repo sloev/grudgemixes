@@ -1,3 +1,12 @@
+## Session 241 — deposited Kin-dza-dza 2040-2100s film-mix excerpt + Lead Belly Looky Looky Yonder / Black Betty (Musicraft 1939 restored)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2040-2100s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2040-2100s.flac | 1SJY3nMaG6jCc275OjcgNmzemAz_29X_m | 1155902 | 60.000000 | a5dfd0017e92952bf90c2a3f99dc2405 | session 241; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2040-2100 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| Looky, Looky, Yonder / Black Betty / Yallow Women's Door Bells | Lead Belly | Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs (preferred 3.8mil stylus equalized) | GM-US_LeadBelly_LookyLookyYonder_BlackBetty_Musicraft_1939.flac | 1oyarQj7UP_bZwSFGZv4I6t0D2bYHS8Ta | 68963533 | 184.197000 | c0250a2e93a1a864ff3eca858b75d7ba | session 241; source https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/03%20-%20Looky%2C%20Looky%2C%20Yonder%20Black%20Betty%20Yallow%20Wom%20-%20Lead%20Belly-restored.flac ; object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-11 session 241. Prior mappings below.
+
 ## Session 240 — deposited Lead Belly Bourgeois Blues (Musicraft 1939 restored)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
