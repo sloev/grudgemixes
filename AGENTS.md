@@ -61,8 +61,16 @@ Use `type: collection`, then `title`, `slug`, `date`, `draft`, `description`, `t
 - The automated URL check is structural only. Before changing \`draft\` to false, open the destination and confirm that the exact recording plays. A biography, catalogue, article, archive homepage, or product listing without a player does not qualify.
 
 
+## Article presentation and public-content rules
+- Every recording and mixtape detail page displays its stable catalogue identifier as **Item №X**.
+- If an article has an existing image, place it at the top of the article, before the item number and headline. Preserve its caption, alt text, creator, source and licence.
+- Keep the original jagged/torn top edge on every article page. It must not overlap or obscure the image, identifier, headline or text.
+- TODO / To do sections and work-in-progress disclaimers are editorial material, not public article content. They may remain in source files, but must not appear in generated public HTML.
+- Research recording history per article. Verify recording date separately from release date, and verify location, performers, personnel, label, catalogue number and recording circumstances where applicable. Cite reliable sources in `urls`; distinguish confirmed facts from inference and uncertainty. Never fill gaps with guesses.
+- Do not publish a factual correction merely because it appears in a review or suggestion; independently check the source evidence first.
+
 ## Visual constitution — non-negotiable
-- The masthead text is exactly **a catalog of refusal**: black on red, full page width. Do not rename, shrink into a badge, or replace it with a conventional logo.
+- The masthead text is exactly **a catalog of refusal**: black on red, full page width. Do not rename, shrink into a badge, or replace it with a conventional logo. Do not add a subtitle, tagline or descriptive introduction to the header; the order is title, menu, then page content.
 - Every individual recording and mixtape post retains its jagged/torn top edge. Do not smooth it away, replace it with rounded cards, or remove its pseudo-element/clip-path treatment.
 - Extend the existing red/black/white and torn-paper language. Preserve the current red identity.
 - Respect `prefers-reduced-motion`; keep controls keyboard accessible.
