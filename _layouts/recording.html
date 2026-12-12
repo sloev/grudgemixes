@@ -21,8 +21,7 @@ layout: default
   {% assign public_content = public_content | split: '<h2 id="todo">TODO</h2>' | first %}
   {% assign public_content = public_content | split: '<h2>To do</h2>' | first %}
   {% assign public_content = public_content | replace: '<p>This post is a work in progress.</p>', '' | replace: '<p>Work in progress.</p>', '' %}
-  <div class="prose">{{ public_content }}</div>
-  {% if page.listening_notes %}<section class="listening-notes"><h2>Listen for</h2><p>{{ page.listening_notes | escape }}</p></section>{% endif %}
+  <div class="prose">{{ public_content }}{% if page.listening_notes %}<h2>Listen for</h2><p>{{ page.listening_notes | escape }}</p>{% endif %}</div>
   {% if page.recording_embed_url and page.recording_embed_url != "" %}
     <section class="listen-section">
       <h2>Listen</h2>
