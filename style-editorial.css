@@ -16,3 +16,9 @@
 .post-focus { margin:1rem 0; font:.85rem/1.5 monospace; }
 .listening-notes,.related-posts { margin:2rem 0; padding-top:1rem; border-top:1px solid #777; }
 @media(prefers-reduced-motion:reduce){.catalogue-row,.row-image img{transition:none!important}}
+
+.row-artwork { display:block; background:#d52f2f; }
+.row-artwork svg { display:block; width:100%; height:100%; }
+.entry-artwork { background:#d52f2f; }
+.entry-artwork svg { display:block; width:100%; height:auto; }
+.entry-artwork figcaption { font: .72rem/1.4 monospace; letter-spacing:.04em; }

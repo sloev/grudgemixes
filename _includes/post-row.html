@@ -17,7 +17,16 @@
   data-when="{{ include.post.when | downcase | escape }}">
   {% if include.post.images and include.post.images.size > 0 %}
     <a class="row-image" href="{{ include.post.url | relative_url }}" aria-label="Open {{ include.post.title | escape }}">
-      <img src="{{ image_href }}" alt="{{ image_parts[1] | default: include.post.title | escape }}" loading="lazy">
+      <img src="{{ image_href }}" alt="{{ include.post.image_alt | default: image_parts[1] | default: include.post.title | escape }}" loading="lazy">
+    </a>
+  {% else %}
+    <a class="row-image row-artwork" href="{{ include.post.url | relative_url }}" aria-label="Open {{ include.post.title | escape }}">
+      <svg viewBox="0 0 1200 360" role="img" aria-label="Editorial artwork, not a historical image">
+        <rect width="1200" height="360" fill="#d52f2f"/><path d="M0 280 L1200 70 L1200 360 L0 360Z" fill="#000"/>
+        <text x="28" y="58" fill="#000" font-family="monospace" font-size="20" letter-spacing="5">A CATALOG OF REFUSAL / NO. {{ catalogue_number }}</text>
+        <text x="28" y="210" fill="#000" font-family="Georgia,serif" font-size="58" font-weight="bold">{{ include.post.title | truncate: 38 | escape }}</text>
+        <text x="28" y="330" fill="#fff" font-family="monospace" font-size="14" letter-spacing="3">EDITORIAL ARTWORK</text>
+      </svg>
     </a>
   {% endif %}
   <div class="row-content">
