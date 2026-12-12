@@ -118,8 +118,9 @@ button,input,select { font:inherit; }
 
 /* Article pages: readable measure, restrained image sizing, no overlapping art. */
 .single-entry {
+  --entry-padding:clamp(1.1rem,3.2vw,3rem);
   width:min(100% - 2*var(--page-gutter), 1080px); min-width:0;
-  margin:1.2rem auto 3rem; padding:clamp(1.1rem,3.2vw,3rem);
+  margin:1.2rem auto 3rem; padding:var(--entry-padding);
   background:var(--paper); color:var(--black); overflow-wrap:anywhere;
 }
 .single-entry > * { max-width:100%; }
@@ -135,11 +136,9 @@ button,input,select { font:inherit; }
 .post-meta dd { min-width:0; margin:0; }
 .post-tags { margin:0 0 1.2rem; }
 .post-tags .tag { display:inline-block; margin:0 .35rem .35rem 0; padding:.18rem .48rem; border:1px solid #bbb; font:.75rem/1.3 Arial,sans-serif; }
-.entry-image { width:100%; margin:1.5rem 0; }
-.entry-image img { display:block; width:auto; max-width:100%; max-height:80vh; height:auto; margin:0 auto; object-fit:contain; }
-.entry-image figcaption { margin-top:.5rem; color:#555; font:.72rem/1.5 Arial,sans-serif; }
-.entry-artwork { aspect-ratio:auto; overflow:visible; background:transparent; }
-.entry-artwork svg { display:block; width:100%; height:auto; aspect-ratio:16/8; background:var(--red); }
+.entry-image { display:block; width:calc(100% + 2*var(--entry-padding)); aspect-ratio:16/9; margin:calc(-1*var(--entry-padding)) calc(-1*var(--entry-padding)) 1.5rem; overflow:hidden; background:#fff; }
+.entry-image img { display:block; width:100%; height:100%; max-width:none; max-height:none; margin:0; object-fit:cover; object-position:center; }
+.entry-artwork { background:#fff; }
 .prose { max-width:72ch; font-size:1.06rem; line-height:1.72; }
 .prose p { margin:0 0 1.15em; }
 .prose h2,.single-entry section h2 { margin:2rem 0 .7rem; font:700 clamp(1.45rem,3vw,2.1rem)/1.1 Georgia,"Times New Roman",serif; }
@@ -205,5 +204,3 @@ button,input,select { font:inherit; }
 .entry-image { margin:.25rem 0 1.25rem; }
 .entry-image img { max-height:72vh; }
 
-/* Red backing makes the shared torn top edge visible around article images. */
-.entry-image-frame { display:flex; justify-content:center; background:var(--red); }
