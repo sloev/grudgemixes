@@ -48,9 +48,9 @@ The GitHub Actions audit reports withheld entries and checks the public set. Its
 
 ## Editorial radar and research intake
 - [Editorial radar](EDITORIAL_RADAR.md) describes the subjects the project actively seeks.
-- `_data/editorial_radar.yml` is the structured counterpart used by the public [Focuses](/grudgemixes/focuses/) index.
+- `_data/editorial_radar.yml` is the structured counterpart used by the public [Focuses](https://sloev.github.io/grudgemixes/focuses/) index.
 - [Research inbox](inbox/README.md) explains how to submit and process leads. Put one YAML file per lead in `inbox/leads/`; inbox material is excluded from the public site.
-- [About and methodology](/grudgemixes/about/) explains the project's scope, research standards, ethics and image policy.
+- [About and methodology](https://sloev.github.io/grudgemixes/about/) explains the project's scope, research standards, ethics and image policy.
 - Research notes in `scripts/research/` remain working drafts until they pass the public catalogue gates.
 
 The exact masthead, black-on-red full-width treatment and jagged top edge on every individual post are intentional, non-negotiable parts of the site's identity.
