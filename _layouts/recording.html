@@ -11,9 +11,10 @@ layout: default
     {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
     <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}{% if page.image_creator %} · Image: {{ page.image_creator | escape }}{% endif %}{% if page.image_license %} · {{ page.image_license | escape }}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source | escape }}">Image source ↗</a>{% endif %}</figcaption></figure>
   {% else %}
-    <figure class="entry-image entry-artwork" role="img" aria-label="Editorial artwork for {{ page.title | escape }}">
-      <svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1200" height="675" fill="#d52f2f"/><circle cx="850" cy="330" r="245" fill="#050505"/><circle cx="850" cy="330" r="175" fill="#d52f2f"/><circle cx="850" cy="330" r="92" fill="#050505"/><path d="M0 520 L540 0 L700 0 L180 675 L0 675Z" fill="#050505"/></svg>
-      <figcaption>Editorial artwork, not a historical photograph.</figcaption>
+    {% assign placeholder_path = '/media/placeholders/' | append: page.name | append: '.svg' | relative_url %}
+    <figure class="entry-image entry-artwork">
+      <img src="{{ placeholder_path }}" alt="Generated editorial cover for {{ page.title | escape }} — not a historical image">
+      <figcaption>Generated editorial placeholder — not a historical image.</figcaption>
     </figure>
   {% endif %}
 
