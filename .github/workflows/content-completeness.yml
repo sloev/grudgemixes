@@ -1,0 +1,38 @@
+name: Editorial content completeness audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'posts/_recordings/**'
+      - 'posts/_mixtapes/**'
+      - 'scripts/audit_content_completeness.py'
+      - '.github/workflows/content-completeness.yml'
+  schedule:
+    - cron: '37 5 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: content-completeness-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pyyaml
+      - name: Generate editorial completeness report
+        run: python scripts/audit_content_completeness.py --output "$RUNNER_TEMP/content-completeness.md"
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-content-completeness
+          path: ${{ runner.temp }}/content-completeness.md
+          if-no-files-found: error
