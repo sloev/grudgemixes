@@ -44,3 +44,13 @@ We never mock the people who made this music. When there is a joke, it is on tas
 The source repository keeps research drafts, but the live site publishes only recordings with \`draft: false\` and a recording-specific listening URL or approved player embed. Mixtapes are published only when every referenced recording is public. Unfinished or unlistenable entries remain in the repository and are automatically excluded from the site; they return when their story, access, and playback checks are complete.
 
 The GitHub Actions audit reports withheld entries and checks the public set. Its URL check is structural, not proof of playback: each link still requires a human check that the exact recording plays.
+
+
+## Editorial radar and research intake
+- [Editorial radar](EDITORIAL_RADAR.md) describes the subjects the project actively seeks.
+- `_data/editorial_radar.yml` is the structured counterpart used by the public [Focuses](/grudgemixes/focuses/) index.
+- [Research inbox](inbox/README.md) explains how to submit and process leads. Put one YAML file per lead in `inbox/leads/`; inbox material is excluded from the public site.
+- [About and methodology](/grudgemixes/about/) explains the project's scope, research standards, ethics and image policy.
+- Research notes in `scripts/research/` remain working drafts until they pass the public catalogue gates.
+
+The exact masthead, black-on-red full-width treatment and jagged top edge on every individual post are intentional, non-negotiable parts of the site's identity.

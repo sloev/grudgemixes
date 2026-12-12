@@ -8,7 +8,14 @@ layout: default
   <p class="entry-kicker"><span class="catalogue-number">#{{ catalogue_number }}</span><span>Mixtape</span></p>
   <h1>{{ page.title | escape }}</h1>
   {% if page.description %}<p class="entry-summary">{{ page.description | escape }}</p>{% endif %}
-  {% if page.images and page.images.size > 0 %}{% assign image_parts = page.images[0] | split: " | " %}<figure class="entry-image"><img src="{{ '/' | append: image_parts[0] | relative_url }}" alt="{{ image_parts[1] | default: page.title | escape }}"><figcaption>{{ image_parts[1] | escape }}</figcaption></figure>{% endif %}
+  {% if page.refuses %}<p class="refusal-line"><strong>This mix refuses:</strong> {{ page.refuses | join: ", " | escape }}.</p>{% endif %}
+  {% if page.focus and page.focus.size > 0 %}<p class="post-focus">Editorial focus: {% for focus_id in page.focus %}{% assign focus_item = site.data.editorial_radar.focuses | where: "id", focus_id | first %}{% if focus_item %}<a href="{{ '/focuses/' | relative_url }}#{{ focus_item.id }}">{{ focus_item.title | escape }}</a>{% else %}{{ focus_id | escape }}{% endif %}{% endfor %}</p>{% endif %}
+  {% if page.images and page.images.size > 0 %}
+    {% assign image_parts = page.images[0] | split: " | " %}
+    {% assign image_src = image_parts[0] %}
+    {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
+    <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}</figcaption></figure>
+  {% endif %}
   <div class="prose">{{ content }}</div>
   {% if page.tracks %}
     <section class="track-section"><h2>Tracklist</h2><ol class="tracklist">

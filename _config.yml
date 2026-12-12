@@ -1,4 +1,4 @@
-title: Spite Frequencies
+title: "a catalog of refusal"
 tagline: "Music made where it wasn't wanted, and songs that kept the score."
 description: >-
   Recordings and mixtapes of music made under refusal, ban, ridicule, or accident.
@@ -37,6 +37,8 @@ twitter:
 markdown: kramdown
 permalink: pretty
 exclude:
+  - EDITORIAL_RADAR.md
+  - inbox
   - AGENTS.md
   - scripts
   - README.md
