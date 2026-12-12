@@ -1,3 +1,12 @@
+## Session 245 — deposited Kin-dza-dza 2280-2340s film-mix excerpt + Lead Belly The Gallis Pole (Musicraft 1939 restored)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2280-2340s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2280-2340s.flac | 1mYhUWBCpRz1JO12fQ7sWZiM95EU9tlxK | 1404837 | 60.000000 | e4149d4591de0479accdeb3061826242 | session 245; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2280-2340 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| The Gallis Pole | Lead Belly | Musicraft 1939 sessions, GBIA restored transfer of Negro Sinful Songs (preferred 3.8mil stylus equalized) | GM-US_LeadBelly_GallisPole_Musicraft_1939.flac | 15SdljWDvqk0JlVepv6zGDI0BhX37ShdQ | 68885279 | 187.388021 | 2573242dafb4a6b761bb3d41cc669198 | session 245; source https://archive.org/download/78_aint-goin-down-to-the-well-no-mo-go-down-old-hannah_lead-belly_gbia0047555/09%20-%20The%20Gallis%20Pole%20-%20Lead%20Belly-restored.flac ; object type: 78rpm archival transfer / restored commercial recording / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-12 session 245. Prior mappings below.
+
 ## Session 244 — deposited Kin-dza-dza 2220-2280s film-mix excerpt + Lead Belly De Kalb Blues (Musicraft 1939 restored)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
