@@ -300,6 +300,10 @@ jobs:
                   images = [images]
               current = str(images[0]) if images else ''
               current_path = current.split('|', 1)[0].strip()
+              # Fill gaps only: never replace an existing editorially selected image.
+              if images:
+                  print(f'PRESERVE EXISTING IMAGE: {post} -> {current_path}')
+                  continue
               title = str(front.get('title') or post.stem)
               who = str(front.get('who') or '')
               what = str(front.get('what') or '')
