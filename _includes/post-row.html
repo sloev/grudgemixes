@@ -26,6 +26,7 @@
     </a>
   {% endif %}
   <div class="row-content">
+    <p class="row-number">Item №{{ catalogue_number }}</p>
     <h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h2>
     {% if include.post.summary %}<p class="row-summary">{{ include.post.summary | escape }}</p>{% endif %}
     <div class="row-footer">
