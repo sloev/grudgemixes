@@ -4,10 +4,10 @@ title: "The Shaggs, \"Philosophy of the World\" (Third World, 1969)"
 slug: "the-shaggs-philosophy-of-the-world-third-world-1969"
 date: "2026-11-20"
 draft: true
-summary: "Three sisters made to record by their father; famously both mocked and revered. Recording: LP recorded at Fleetwood Studios, Revere, 9 Mar 1969; 1,000 pressed, about 100 survived Why it's here: The archetype of the unwanted voice. The anchor, not the discovery. Rights / consent: ⚠ Living makers; Light in the Attic."
+summary: "The Shaggs recorded their debut LP at Fleetwood Studios in Revere, Massachusetts, on 9 March 1969."
 who: "The Shaggs"
 when: "1969"
-where: "US"
+where: "Fleetwood Studios, Revere, Massachusetts"
 country: "USA"
 what: "\"Philosophy of the World\" (Third World, 1969)"
 medium: ""
@@ -15,7 +15,8 @@ tags:
   - "unwanted"
 recording_url: "https://theshaggs.bandcamp.com/album/philosophy-of-the-world"
 urls:
-  - "https://en.wikipedia.org/wiki/The_Shaggs"
+  - "https://www.allmusic.com/album/r17782"
+  - "https://shaggs.com/notes_ts.html"
 images:
   - "media/200-the-shaggs-philosophy-of-the-world-third-world-1969-2.jpg | Philosophy of the World | The Shaggs; source: https://theshaggs.bandcamp.com/album/philosophy-of-the-world"
 ---
