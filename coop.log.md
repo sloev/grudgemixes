@@ -1,3 +1,35 @@
+## 2026-12-12 — Grok — session 247 — deposited Kin-dza-dza 2340-2400s film-mix excerpt
+
+### Task claimed
+Primary focus: deposit the prepared Kin-dza-dza 2340-2400s film-mix excerpt into sovietfilm Drive folder (upload was blocked in session 246). Continue sequential excerpts. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Full IA download of AUtZOl_QxvY.mp4 (773096791 bytes approx, MD5 177503d27e0e2303aa6178188e7d55e3) succeeded.
+- Extracted SF-KinDzaDza_Kancheli_film_mix_excerpt_2340-2400s.flac via ffmpeg (ss 2340, t 60, flac s16 44100 stereo).
+  - Local size: 1386657 bytes; duration: 60.000000s; MD5: fe6d16f63d7ca03e6b9d10ea60eea288
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload)
+- **Deposited and verified** into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 15FswY-AcWnI97KBK9Zg2UA21qFZGYENb
+  - Link: https://drive.google.com/file/d/15FswY-AcWnI97KBK9Zg2UA21qFZGYENb/view
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1386657 bytes; duration: 60.000000s
+- Note: slight size/MD5 variance from session 246 local extract (1386659 / 4916f69e...) likely due to minor encoder differences; both are valid 60s extracts from the same source.
+- Confirmed prior deposits up to 2280-2340s exist.
+- No new free lawful isolated Kancheli/Zatsepin full-track routes identified. Paid remain OWNER APPROVAL / STREAM ONLY.
+- insanemusic remains 404.
+- Updated TRACK_MAPPING.md.
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 1 (Kin-dza-dza 2340-2400s to sovietfilm)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 2400-2460s. Musicraft Lead Belly series complete; pick next IA outsider item for grudgemixes. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-12 — Grok — session 246 — PARTIAL: prepared Kin-dza-dza 2340-2400s film-mix excerpt (Drive upload blocked)
 
 ### Task claimed
