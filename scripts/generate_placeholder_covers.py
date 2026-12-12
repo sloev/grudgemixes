@@ -6,18 +6,20 @@ Generated files live in media/placeholders/ and are safe to regenerate.
 """
 from pathlib import Path
 import hashlib
-import html
 import math
 import re
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "media" / "placeholders"
+# Strict monochrome: only black, white and neutral grays.
 PALETTES = [
-    ("#a31313", "#0f0e0c", "#f4f1ea", "rgba(15,14,12,.55)", "#f4f1ea"),
-    ("#0f0e0c", "#a31313", "#f4f1ea", "rgba(244,241,234,.4)", "#f4f1ea"),
-    ("#f4f1ea", "#0f0e0c", "#a31313", "rgba(15,14,12,.4)", "#0f0e0c"),
-    ("#0f0e0c", "#f4f1ea", "#a31313", "rgba(109,106,99,.55)", "#f4f1ea"),
+    ("#ffffff", "#050505", "#777777"),
+    ("#050505", "#ffffff", "#aaaaaa"),
+    ("#d8d8d8", "#080808", "#ffffff"),
+    ("#ffffff", "#222222", "#999999"),
+    ("#111111", "#eeeeee", "#666666"),
+    ("#eeeeee", "#000000", "#bbbbbb"),
 ]
 
 def hash32(value):
@@ -37,16 +39,6 @@ class Random32:
         t &= 0xffffffff
         return ((t ^ (t >> 14)) & 0xffffffff) / 4294967296
 
-def wrap(text, limit=24, max_lines=4):
-    lines, line = [], ""
-    for word in re.sub(r"\s+", " ", str(text)).split():
-        candidate = (line + " " + word).strip()
-        if line and len(candidate) > limit:
-            lines.append(line); line = word
-        else: line = candidate
-    if line: lines.append(line)
-    return lines[:max_lines]
-
 def jagged(rand, width, height, teeth=18):
     points = ["0,0", f"{width},0"]
     seg = width / teeth
@@ -58,69 +50,88 @@ def jagged(rand, width, height, teeth=18):
 
 def art_for(kind, rand, w, h, fg, accent):
     out = []
-    if kind == 0:  # concentric record grooves
-        cx, cy = w*(.3+rand()*.4), h*(.32+rand()*.26)
-        radius, count = math.hypot(w,h)*.55, 24+int(rand()*14)
-        for i in range(1,count+1):
-            dash = f' stroke-dasharray="{2+int(rand()*6)} {4+int(rand()*10)}"' if rand()<.3 else ""
-            color = accent if rand()<.12 else fg
-            out.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{radius*i/count*(.85+rand()*.2):.1f}" fill="none" stroke="{color}" stroke-width="{.8+rand()*2.6:.1f}"{dash}/>')
-        out.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{6+rand()*10:.1f}" fill="{accent}"/>')
-    elif kind == 1:  # waveform bars
-        n=44+int(rand()*28); bw=w/n
+    if kind == 0:  # oversized concentric record grooves
+        cx, cy = w*(.22+rand()*.56), h*(.2+rand()*.6)
+        for i in range(34):
+            r = 18 + i * (max(w,h)*.026)
+            out.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="{fg if i%4 else accent}" stroke-width="{1+rand()*5:.1f}"/>')
+    elif kind == 1:  # irregular waveform field
+        n=35+int(rand()*55); bw=w/n
         for i in range(n):
-            env=math.sin(math.pi*i/n)**.7
-            bh=max(4,h*.62*env*(.25+rand()*.95))
-            out.append(f'<rect x="{i*bw+bw*.15:.1f}" y="{h*.8-bh:.1f}" width="{bw*.7:.1f}" height="{bh:.1f}" fill="{accent if rand()<.1 else fg}"/>')
-    elif kind == 2:  # torn tape strips
-        for _ in range(5+int(rand()*4)):
-            sw=w*(.18+rand()*.3); sh=14+rand()*44
-            x,y=rand()*(w-sw),rand()*h*.7
-            pts=jagged(rand,sw,sh,6+int(rand()*5))
-            out.append(f'<g transform="translate({x:.1f} {y:.1f}) rotate({(rand()-.5)*14:.1f})"><polygon points="{pts}" fill="{accent if rand()<.5 else fg}" opacity=".92"/></g>')
-    elif kind == 3:  # punch-card grid
-        cols,rows=12+int(rand()*8),6+int(rand()*4); cw,ch=w/cols,h/rows
+            bh=12+h*(.12+rand()*.76)
+            y=h*.5-bh*.5+(rand()-.5)*h*.18
+            out.append(f'<rect x="{i*bw:.1f}" y="{y:.1f}" width="{bw*.55:.1f}" height="{bh:.1f}" fill="{fg if i%5 else accent}"/>')
+    elif kind == 2:  # torn geometric paper strips
+        for _ in range(9+int(rand()*12)):
+            sw=w*(.12+rand()*.42); sh=h*(.035+rand()*.16)
+            x=rand()*(w-sw); y=rand()*h
+            out.append(f'<path d="M{x:.1f},{y:.1f} l{sw*.18:.1f},{-sh*.18:.1f} l{sw*.82:.1f},{sh*.2:.1f} l{-sw*.12:.1f},{sh:.1f} l{-sw*.88:.1f},{-sh*.12:.1f} Z" fill="{fg if rand()<.7 else accent}"/>')
+    elif kind == 3:  # radial burst
+        cx,cy=w*(.25+rand()*.5),h*(.25+rand()*.5)
+        for i in range(72):
+            a=math.tau*i/72; r1=25+rand()*90; r2=max(w,h)*(.28+rand()*.42)
+            x1,y1=cx+math.cos(a)*r1,cy+math.sin(a)*r1
+            x2,y2=cx+math.cos(a)*r2,cy+math.sin(a)*r2
+            out.append(f'<path d="M{x1:.1f},{y1:.1f} L{x2:.1f},{y2:.1f}" stroke="{fg if i%4 else accent}" stroke-width="{1+rand()*5:.1f}"/>')
+    elif kind == 4:  # topographic contour lines
+        for j in range(24):
+            y=h*(j/24); amp=h*(.04+rand()*.24); phase=rand()*math.tau; freq=1+rand()*4
+            pts=[]
+            for i in range(81):
+                x=w*i/80; yy=y+math.sin(i/80*freq*math.tau+phase)*amp+math.sin(i/80*13+phase)*amp*.13
+                pts.append(f'{x:.1f},{yy:.1f}')
+            out.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{fg if j%5 else accent}" stroke-width="{1+rand()*3:.1f}"/>')
+    elif kind == 5:  # cut-paper circles and discs
+        for _ in range(28):
+            r=12+rand()*h*.25; x=rand()*w; y=rand()*h
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{fg if rand()<.6 else accent}" opacity="{.55+rand()*.45:.2f}"/>')
+    elif kind == 6:  # dense halftone dots
+        step=18+rand()*22; r=2+rand()*5
+        for y in range(-10,int(h+step),int(step)):
+            for x in range(-10,int(w+step),int(step)):
+                rr=r*(.25+rand()*1.8)
+                if rand()<.82: out.append(f'<circle cx="{x+rand()*step*.3:.1f}" cy="{y+rand()*step*.3:.1f}" r="{rr:.1f}" fill="{fg if rand()<.75 else accent}"/>')
+    elif kind == 7:  # brutalist checker blocks
+        cols,rows=18,10; cw,ch=w/cols,h/rows
         for y in range(rows):
             for x in range(cols):
-                r=rand(); xx,yy=x*cw,y*ch
-                if r<.2:
-                    out.append(f'<rect x="{xx:.1f}" y="{yy:.1f}" width="{cw:.1f}" height="{ch:.1f}" fill="{accent if rand()<.3 else fg}"/>')
-                elif r<.4:
-                    out.append(f'<circle cx="{(xx+cw/2):.1f}" cy="{(yy+ch/2):.1f}" r="{min(cw,ch)*.22:.1f}" fill="{fg}"/>')
-                elif r<.5:
-                    out.append(f'<rect x="{xx+cw*.18:.1f}" y="{yy+ch*.18:.1f}" width="{cw*.64:.1f}" height="{ch*.64:.1f}" fill="none" stroke="{fg}" stroke-width="2"/>')
-    else:  # risograph bands
-        n=14+int(rand()*10); bh=h/n
-        for i in range(n):
-            if rand()<.75:
-                out.append(f'<rect y="{i*bh:.1f}" width="{w*(.5+rand()*.5):.1f}" height="{bh*(.4+rand()*.55):.1f}" fill="{accent if rand()<.18 else fg}"/>')
+                if rand()<(.25 if (x+y)%2 else .72):
+                    out.append(f'<rect x="{x*cw:.1f}" y="{y*ch:.1f}" width="{cw*rand():.1f}" height="{ch*rand():.1f}" fill="{fg if rand()<.72 else accent}"/>')
+    elif kind == 8:  # diagonal engraving
+        for i in range(-int(h),int(w),12+int(rand()*10)):
+            out.append(f'<path d="M{i},0 L{i-h},{h}" stroke="{fg if rand()<.8 else accent}" stroke-width="{1+rand()*4:.1f}"/>')
+    elif kind == 9:  # eccentric spirals
+        for _ in range(5+int(rand()*7)):
+            cx,cy=rand()*w,rand()*h; pts=[]
+            turns=2+rand()*7
+            for i in range(220):
+                t=i/219; a=t*turns*math.tau; r=5+t*(30+rand()*0 if i==0 else 0)+t*max(w,h)*.22
+                pts.append(f'{cx+math.cos(a)*r:.1f},{cy+math.sin(a)*r:.1f}')
+            out.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{fg if rand()<.8 else accent}" stroke-width="{1+rand()*4:.1f}"/>')
+    elif kind == 10:  # bold arcs and cropped circles
+        for _ in range(20):
+            cx,cy=rand()*w,rand()*h; r=30+rand()*h*.7
+            out.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="{fg if rand()<.8 else accent}" stroke-width="{5+rand()*30:.1f}"/>')
+    else:  # abstract sound pressure / equalizer blocks
+        cols=24; cw=w/cols
+        for x in range(cols):
+            for y in range(8):
+                if rand()<(.2+rand()*.45):
+                    ww=cw*(.25+rand()*.7); hh=h*(.04+rand()*.17)
+                    out.append(f'<rect x="{x*cw:.1f}" y="{y*h/8+rand()*h/16:.1f}" width="{ww:.1f}" height="{hh:.1f}" fill="{fg if rand()<.8 else accent}"/>')
     return "".join(out)
 
 def cover(slug, title):
     w,h=1200,630
     seed=hash32(slug); rand=Random32(seed)
-    bg,fg,accent,faded,reveal=PALETTES[seed % len(PALETTES)]
-    kind=hash32(slug+"::v") % 5
+    bg,fg,accent=PALETTES[seed % len(PALETTES)]
+    kind=hash32(slug+"::visual-language") % 12
     art=art_for(kind,rand,w,h,fg,accent)
-    number=re.search(r"\d+",slug)
-    number=number.group(0) if number else "000"
-    lines=wrap(title or slug)
-    fs=h*(.085 if len(lines)>2 else .11); tx=w*.06
-    ty=h*(.36 if len(lines)>2 else .4); tear=h*.09
     ident="c"+format(seed,"x")
-    tspans="".join(f'<tspan x="{tx:.1f}" dy="{0 if i==0 else fs*1.08:.1f}">{html.escape(line)}</tspan>' for i,line in enumerate(lines))
-    stamp=""
-    if rand()<.45:
-        sw,sh=w*.22,h*.085
-        stamp=f'<g transform="translate({w*.64:.1f} {h*.12:.1f}) rotate({rand()*16-8:.1f})"><rect width="{sw:.1f}" height="{sh:.1f}" fill="none" stroke="{accent}" stroke-width="3"/><text x="{sw/2:.1f}" y="{sh*.68:.1f}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="{sh*.52:.1f}" letter-spacing="{sh*.06:.1f}" fill="{accent}">REFUSED</text></g>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(title)} — item №{number}">
-<defs><filter id="{ident}g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="{seed%97}"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7"/></filter><clipPath id="{ident}v"><rect width="{w}" height="{h-tear:.1f}"/></clipPath></defs>
-<rect width="{w}" height="{h}" fill="{bg}"/><g clip-path="url(#{ident}v)">{art}</g>{stamp}
-<rect width="{w}" height="{h}" filter="url(#{ident}g)" opacity=".12"/>
-<rect x="{tx:.1f}" y="{ty-fs*1.15:.1f}" width="{w*.05:.1f}" height="{fs*.14:.1f}" fill="{accent}"/>
-<text x="{tx:.1f}" y="{ty:.1f}" font-family="Arial,sans-serif" font-weight="700" font-size="{fs:.1f}" letter-spacing="{fs*.01:.1f}" fill="{accent}">{tspans}</text>
-<text x="{tx:.1f}" y="{h-tear-h*.39:.1f}" font-family="monospace" font-size="{h*.033:.1f}" fill="{faded}">A CATALOG OF REFUSAL — ITEM №{number}</text>
-<polygon points="{jagged(rand,w,tear)}" transform="translate(0 {h-tear:.1f})" fill="{reveal}"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Abstract monochrome graphic">
+<defs><filter id="{ident}g"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="{seed%97}"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .45"/></filter><clipPath id="{ident}v"><rect width="{w}" height="{h}"/></clipPath></defs>
+<rect width="{w}" height="{h}" fill="{bg}"/><g clip-path="url(#{ident}v)">{art}</g>
+<rect width="{w}" height="{h}" filter="url(#{ident}g)" opacity=".10"/>
 </svg>'''
 
 def frontmatter(path):
