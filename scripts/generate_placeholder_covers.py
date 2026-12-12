@@ -39,7 +39,7 @@ class Random32:
 
 def wrap(text, limit=24, max_lines=4):
     lines, line = [], ""
-    for word in re.sub(r"\\s+", " ", str(text)).split():
+    for word in re.sub(r"\s+", " ", str(text)).split():
         candidate = (line + " " + word).strip()
         if line and len(candidate) > limit:
             lines.append(line); line = word
@@ -102,7 +102,7 @@ def cover(slug, title):
     bg,fg,accent,faded,reveal=PALETTES[seed % len(PALETTES)]
     kind=hash32(slug+"::v") % 5
     art=art_for(kind,rand,w,h,fg,accent)
-    number=re.search(r"\\d+",slug)
+    number=re.search(r"\d+",slug)
     number=number.group(0) if number else "000"
     lines=wrap(title or slug)
     fs=h*(.085 if len(lines)>2 else .11); tx=w*.06
@@ -125,7 +125,7 @@ def cover(slug, title):
 
 def frontmatter(path):
     raw=path.read_text(encoding="utf-8")
-    match=re.match(r"\\A---\\s*\\n(.*?)\\n---(?:\\s*\\n|\\Z)",raw,re.S)
+    match=re.match(r"\A---\s*\n(.*?)\n---(?:\s*\n|\Z)",raw,re.S)
     if not match: return None
     data=yaml.safe_load(match.group(1)) or {}
     return data if isinstance(data,dict) else None
