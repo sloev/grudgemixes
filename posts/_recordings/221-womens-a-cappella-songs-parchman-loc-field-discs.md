@@ -20,6 +20,8 @@ urls:
   - "https://www.loc.gov/static/collections/alan-lomax-manuscripts/documents/lomax_chronology.pdf"
   - "https://english.duke.edu/events/jailhouse-blues-music-parchman-farm"
   - "https://www.wirz.de/music/rosetta.htm"
+focus:
+  - "music-under-confinement"
 ---
 
 **Where and when:** Mississippi State Penitentiary; Date(s): 1936, 1939; Medium: Instantaneous disc
