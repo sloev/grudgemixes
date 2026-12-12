@@ -8,6 +8,8 @@ layout: default
   <p class="entry-kicker"><span class="catalogue-number">#{{ catalogue_number }}</span></p>
   <h1>{{ page.title | escape }}</h1>
   {% if page.summary %}<p class="entry-summary">{{ page.summary | escape }}</p>{% endif %}
+  {% if page.refuses %}<p class="refusal-line"><strong>This mix refuses:</strong> {{ page.refuses | join: ", " | escape }}.</p>{% endif %}
+  {% if page.editorial_type or page.research_status %}<p class="editorial-status">{% if page.editorial_type %}<span>{{ page.editorial_type | replace: "-", " " | escape }}</span>{% endif %}{% if page.research_status %}<span>{{ page.research_status | escape }}</span>{% endif %}</p>{% endif %}
   {% assign meta_artist = page.artist | default: page.who %}
   {% assign meta_year = page.recording_year | default: page.when %}
   {% assign meta_location = page.location | default: page.where %}
@@ -31,9 +33,11 @@ layout: default
     {% else %}
       {% assign image_href = '/' | append: image_src | relative_url %}
     {% endif %}
-    <figure class="entry-image"><img src="{{ image_href }}" alt="{{ image_parts[1] | default: page.title | escape }}"><figcaption>{{ image_parts[1] | escape }}</figcaption></figure>
+    <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}</figcaption></figure>
   {% endif %}
+  {% if page.focus and page.focus.size > 0 %}<p class="post-focus">Editorial focus: {% for focus_id in page.focus %}{% assign focus_item = site.data.editorial_radar.focuses | where: "id", focus_id | first %}{% if focus_item %}<a href="{{ '/focuses/' | relative_url }}#{{ focus_item.id }}">{{ focus_item.title | escape }}</a>{% else %}{{ focus_id | escape }}{% endif %}{% endfor %}</p>{% endif %}
   <div class="prose">{{ content }}</div>
+  {% if page.listening_notes %}<section class="listening-notes"><h2>Listen for</h2><p>{{ page.listening_notes | escape }}</p></section>{% endif %}
   {% if page.recording_embed_url and page.recording_embed_url != "" %}
     <section class="listen-section">
       <h2>Listen</h2>
@@ -48,6 +52,7 @@ layout: default
   {% elsif page.recording_url and page.recording_url != "" %}
     <section class="listen-section"><h2>Listen</h2><a class="source-link" href="{{ page.recording_url | escape }}">Listen to this recording ↗</a></section>
   {% endif %}
+  {% if page.related and page.related.size > 0 %}<section class="related-posts"><h2>Follow the thread</h2><ul>{% for related_slug in page.related %}{% assign related_post = site.recordings | where: "slug", related_slug | first %}{% if related_post %}<li><a href="{{ related_post.url | relative_url }}">{{ related_post.title | escape }}</a></li>{% endif %}{% endfor %}</ul></section>{% endif %}
   {% if page.urls and page.urls.size > 0 %}
     <section class="sources"><h2>Sources & further listening</h2><ol>{% for url in page.urls %}<li><a href="{{ url }}">{{ url }}</a></li>{% endfor %}</ol></section>
   {% endif %}
