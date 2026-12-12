@@ -322,14 +322,7 @@ jobs:
               if not result:
                   missing.append(str(post))
                   print(f'NO IMAGE FOUND: {post}')
-                  # Remove any unverified old image reference; never retain an irrelevant or placeholder image.
-                  if current_path:
-                      front_text = re.sub(r'(?ms)^images:.*?(?=^[^ \t#][^\n]*:|\Z)', '', match.group(1))
-                      updated = raw[:match.start(1)] + front_text.rstrip() + raw[match.end(1):]
-                      post.write_text(updated, encoding='utf-8')
-                      old_file = ROOT / current_path
-                      if current_path.startswith('media/') and old_file.exists():
-                          old_file.unlink()
+                  # Preserve existing content and assets when no candidate is found.
                   continue
 
               content, ext, label, source_url = result
@@ -361,14 +354,8 @@ jobs:
 
           print(f'POSTS SCANNED: {len(posts)}; REAL IMAGES DOWNLOADED: {downloaded}; POSTS STILL WITHOUT A REAL IMAGE: {len(missing)}')
           Path('missing-post-images.txt').write_text('\n'.join(missing) + ('\n' if missing else ''), encoding='utf-8')
-          referenced = set()
-          for post in posts:
-              post_text = post.read_text(encoding='utf-8')
-              referenced.update(re.findall(r'(?<![A-Za-z0-9_])media/[A-Za-z0-9_.-]+', post_text))
-          for asset in MEDIA.iterdir():
-              if asset.is_file() and asset.name != '.gitkeep' and str(asset) not in referenced:
-                  asset.unlink()
-                  print(f'REMOVED ORPHAN IMAGE: {asset}')
+          # No automatic orphan cleanup: media may be referenced outside this scan
+          # or deliberately retained. Remove assets only in a reviewed change.
           PY
       - name: Commit all real images found and report any remaining gaps
         run: |

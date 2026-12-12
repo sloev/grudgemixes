@@ -9,6 +9,8 @@ tracks:
   - "bone-music-roentgenizdat"
   - "cassettes-from-the-198291-kurdish-language-ban"
   - "radio-afghanistan-rta-archive-tapes-hidden-from-the-taliban-1996"
+focus:
+  - "censored-and-smuggled"
 ---
 
 Banning music changes the carrier, not the music.
