@@ -10,13 +10,10 @@ layout: default
     {% assign image_parts = page.images[0] | split: " | " %}
     {% assign image_src = image_parts[0] %}
     {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
-    <figure class="entry-image"><div class="entry-image-frame"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}" data-jagged-image data-number="{{ catalogue_number }}"></div><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}{% if page.image_creator %} · Image: {{ page.image_creator | escape }}{% endif %}{% if page.image_license %} · {{ page.image_license | escape }}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source | escape }}">Image source ↗</a>{% endif %}</figcaption></figure>
+    <div class="entry-image" data-jagged-image data-number="{{ catalogue_number }}"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"></div>
   {% else %}
     {% assign placeholder_path = '/media/placeholders/' | append: post_filename | append: '.svg' | relative_url %}
-    <figure class="entry-image entry-artwork">
-      <div class="entry-image-frame"><img src="{{ placeholder_path }}" alt="Generated editorial cover for {{ page.title | escape }} — not a historical image" data-jagged-image data-number="{{ catalogue_number }}"></div>
-      <figcaption>Generated editorial placeholder — not a historical image.</figcaption>
-    </figure>
+    <div class="entry-image entry-artwork" data-jagged-image data-number="{{ catalogue_number }}"><img src="{{ placeholder_path }}" alt="Abstract monochrome editorial graphic; not a historical image"></div>
   {% endif %}
 
   <h1>{{ page.title | escape }}</h1>
