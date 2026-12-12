@@ -5,7 +5,19 @@ layout: default
 {% assign catalogue_number = page.name | split: "-" | first %}
 <article class="single-entry">
   <p class="back-link"><a href="{{ '/' | relative_url }}">← Recordings</a></p>
-  <p class="entry-kicker"><span class="catalogue-number">#{{ catalogue_number }}</span></p>
+  {% if page.images and page.images.size > 0 %}
+    {% assign image_parts = page.images[0] | split: " | " %}
+    {% assign image_src = image_parts[0] %}
+    {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
+    <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}{% if page.image_creator %} · Image: {{ page.image_creator | escape }}{% endif %}{% if page.image_license %} · {{ page.image_license | escape }}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source | escape }}">Image source ↗</a>{% endif %}</figcaption></figure>
+  {% else %}
+    <figure class="entry-image entry-artwork" role="img" aria-label="Editorial artwork for {{ page.title | escape }}">
+      <svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1200" height="675" fill="#d52f2f"/><circle cx="850" cy="330" r="245" fill="#050505"/><circle cx="850" cy="330" r="175" fill="#d52f2f"/><circle cx="850" cy="330" r="92" fill="#050505"/><path d="M0 520 L540 0 L700 0 L180 675 L0 675Z" fill="#050505"/></svg>
+      <figcaption>Editorial artwork, not a historical photograph.</figcaption>
+    </figure>
+  {% endif %}
+
+  <p class="entry-kicker"><span class="catalogue-number">Item №{{ catalogue_number }}</span></p>
   <h1>{{ page.title | escape }}</h1>
   {% if page.summary %}<p class="entry-summary">{{ page.summary | escape }}</p>{% endif %}
   {% if page.refuses %}<p class="refusal-line"><strong>This mix refuses:</strong> {{ page.refuses | join: ", " | escape }}.</p>{% endif %}
@@ -25,19 +37,12 @@ layout: default
     {% for tag in page.tags %}<span class="tag">{{ tag | escape }}</span>{% endfor %}
   </div>
   {% endif %}
-  {% if page.images and page.images.size > 0 %}
-    {% assign image_parts = page.images[0] | split: " | " %}
-    {% assign image_src = image_parts[0] %}
-    {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
-    <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}{% if page.image_creator %} · Image: {{ page.image_creator | escape }}{% endif %}{% if page.image_license %} · {{ page.image_license | escape }}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source | escape }}">Image source ↗</a>{% endif %}</figcaption></figure>
-  {% else %}
-    <figure class="entry-image entry-artwork" role="img" aria-label="Editorial artwork for {{ page.title | escape }}">
-      <svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1200" height="675" fill="#d52f2f"/><circle cx="850" cy="330" r="245" fill="#050505"/><circle cx="850" cy="330" r="175" fill="#d52f2f"/><circle cx="850" cy="330" r="92" fill="#050505"/><path d="M0 520 L540 0 L700 0 L180 675 L0 675Z" fill="#050505"/></svg>
-      <figcaption>Editorial artwork, not a historical photograph.</figcaption>
-    </figure>
-  {% endif %}
   {% if page.focus and page.focus.size > 0 %}<p class="post-focus">Editorial focus: {% for focus_id in page.focus %}{% assign focus_item = site.data.editorial_radar.focuses | where: "id", focus_id | first %}{% if focus_item %}<a href="{{ '/focuses/' | relative_url }}#{{ focus_item.id }}">{{ focus_item.title | escape }}</a>{% else %}{{ focus_id | escape }}{% endif %}{% endfor %}</p>{% endif %}
-  <div class="prose">{{ content }}</div>
+  {% assign public_content = content | split: '<h2 id="to-do">To do</h2>' | first %}
+  {% assign public_content = public_content | split: '<h2 id="todo">TODO</h2>' | first %}
+  {% assign public_content = public_content | split: '<h2>To do</h2>' | first %}
+  {% assign public_content = public_content | replace: '<p>This post is a work in progress.</p>', '' | replace: '<p>Work in progress.</p>', '' %}
+  <div class="prose">{{ public_content }}</div>
   {% if page.listening_notes %}<section class="listening-notes"><h2>Listen for</h2><p>{{ page.listening_notes | escape }}</p></section>{% endif %}
   {% if page.recording_embed_url and page.recording_embed_url != "" %}
     <section class="listen-section">
