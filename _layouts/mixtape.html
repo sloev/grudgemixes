@@ -2,7 +2,8 @@
 layout: default
 ---
 {% include header.html %}
-{% assign catalogue_number = page.name | split: "-" | first %}
+{% assign post_filename = page.path | split: "/" | last | remove: ".md" %}
+{% assign catalogue_number = post_filename | split: "-" | first %}
 <p class="back-link"><a href="{{ '/mixtapes/' | relative_url }}">← Mixtapes</a></p>
 <article class="single-entry mixtape-entry" data-number="{{ catalogue_number }}">
   {% if page.images and page.images.size > 0 %}
@@ -11,7 +12,7 @@ layout: default
     {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
     <figure class="entry-image"><div class="entry-image-frame"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}" data-jagged-image data-number="{{ catalogue_number }}"></div><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}{% if page.image_creator %} · Image: {{ page.image_creator | escape }}{% endif %}{% if page.image_license %} · {{ page.image_license | escape }}{% endif %}{% if page.image_source %} · <a href="{{ page.image_source | escape }}">Image source ↗</a>{% endif %}</figcaption></figure>
   {% else %}
-    {% assign placeholder_path = '/media/placeholders/' | append: page.name | append: '.svg' | relative_url %}
+    {% assign placeholder_path = '/media/placeholders/' | append: post_filename | append: '.svg' | relative_url %}
     <figure class="entry-image entry-artwork">
       <div class="entry-image-frame"><img src="{{ placeholder_path }}" alt="Generated editorial cover for {{ page.title | escape }} — not a historical image" data-jagged-image data-number="{{ catalogue_number }}"></div>
       <figcaption>Generated editorial placeholder — not a historical image.</figcaption>
