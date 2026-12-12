@@ -62,6 +62,7 @@ Use `type: collection`, then `title`, `slug`, `date`, `draft`, `description`, `t
 
 
 ## Article presentation and public-content rules
+- When a post has no real image, use its deterministic generated cover at `media/placeholders/<post-filename>.svg`. Generate/update these with `python scripts/generate_placeholder_covers.py`; the GitHub Actions workflow commits generated assets. These covers are editorial placeholders, never historical photographs or evidence. Never add them to a post's `images` front matter or image-credit fields. A genuine sourced image always takes precedence.
 - Every recording and mixtape detail page displays its stable catalogue identifier as **Item №X**.
 - If an article has an existing image, place it at the top of the article, before the item number and headline. Preserve its caption, alt text, creator, source and licence.
 - Keep the original jagged/torn top edge on every article page. It must not overlap or obscure the image, identifier, headline or text.
