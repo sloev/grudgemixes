@@ -1,0 +1,39 @@
+title: "Editorial radar"
+intro: "Subjects and histories we are actively looking for. A focus is a research direction, not a requirement for every discovery."
+focuses:
+  - id: psychiatric-institution-music
+    title: "Music from psychiatric institutions"
+    status: active
+    description: "Music made, performed, recorded or organised in psychiatric hospitals, asylums and other mental-health institutions, including patient ensembles and music projects."
+    questions: ["Are there surviving patient-made recordings, choir recordings or documented music projects?", "Who made the recording, who preserved it, and what consent or rights restrictions apply?"]
+    cautions: "Do not sensationalise diagnoses, treat clinical speech as music, or publish private/vulnerable people's recordings without documented consent and a defensible public-interest basis."
+  - id: music-under-confinement
+    title: "Music made under confinement"
+    status: active
+    description: "Prison, camp, detention, exile and institutional recordings, including ensembles and work songs."
+    questions: ["What was the recording context and who controlled its circulation?", "What survives, and what is known about the makers?"]
+    cautions: "Do not romanticise incarceration or coercion; verify provenance and rights."
+  - id: censored-and-smuggled
+    title: "Songs authorities tried to silence"
+    status: active
+    description: "Banned, censored, erased, smuggled, coded and underground music."
+    questions: ["What authority attempted suppression, and what evidence documents it?", "How did the recording or performance survive?"]
+    cautions: "Avoid claims of a ban without contemporary or archival evidence."
+  - id: overlooked-voices-geographies
+    title: "Overlooked voices and musical geographies"
+    status: active
+    description: "Women, local-language archives, diasporic histories and underrepresented regional scenes."
+    questions: ["Which local archives and languages are missing?", "Can the story be researched beyond English-language summaries?"]
+    cautions: "Use names, transliteration and cultural context carefully; avoid treating communities as curiosities."
+  - id: strange-instruments-technologies
+    title: "Strange instruments and forgotten technologies"
+    status: active
+    description: "Early electronic/electromechanical instruments, home-built devices, obsolete media and unusual recording methods."
+    questions: ["Is there an actual eligible recording, rather than only a patent or demonstration report?", "Which claims about the sound are supported by contemporary sources?"]
+    cautions: "Do not label acoustic or electromechanical devices electronic synthesizers without evidence."
+  - id: outsider-private-press
+    title: "Outsider and privately circulated music"
+    status: active
+    description: "Self-taught musicians, private pressings, homemade cassettes, local labels and amateur ensembles."
+    questions: ["Who made and circulated the recording?", "Can the maker's own account or contemporary documentation be found?"]
+    cautions: "Do not equate disability, poverty or mental illness with artistic inferiority or outsider status."

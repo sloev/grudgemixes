@@ -59,3 +59,31 @@ Use `type: collection`, then `title`, `slug`, `date`, `draft`, `description`, `t
 - \`draft: true\` does not hide a Jekyll collection document by itself. The workflow \`scripts/sync_recording_publication.py\` writes the generated exclusion block in \`_config.yml\` so unfinished, unlistenable, or dependent mixtape entries stay out of the public build while remaining in the repository.
 - Never edit the generated exclusion block manually. Clear the draft flag, add a playable recording URL/embed, manually test the exact recording, set `recording_verified: true`, and the workflow will re-include the entry automatically.
 - The automated URL check is structural only. Before changing \`draft\` to false, open the destination and confirm that the exact recording plays. A biography, catalogue, article, archive homepage, or product listing without a player does not qualify.
+
+
+## Visual constitution — non-negotiable
+- The masthead text is exactly **a catalog of refusal**: black on red, full page width. Do not rename, shrink into a badge, or replace it with a conventional logo.
+- Every individual recording and mixtape post retains its jagged/torn top edge. Do not smooth it away, replace it with rounded cards, or remove its pseudo-element/clip-path treatment.
+- Extend the existing red/black/white and torn-paper language. Preserve the current red identity.
+- Respect `prefers-reduced-motion`; keep controls keyboard accessible.
+- Do not change the Jekyll/GitHub Pages architecture without explicit owner approval.
+
+## Editorial radar
+Read `EDITORIAL_RADAR.md` and `_data/editorial_radar.yml` before researching new material. Keep their stable focus IDs aligned. Current priorities:
+- Music from psychiatric hospitals, asylums and other care institutions, with strict privacy, consent and non-sensationalism safeguards.
+- Music made in prisons, detention, camps, exile and other forms of confinement.
+- Music censored, banned, erased, smuggled or circulated against authority.
+- Overlooked women, local-language archives and underrepresented musical geographies.
+- Forgotten recording technologies, unusual instruments and early electronic/electromechanical music.
+- Outsider, private-press, homemade and otherwise overlooked recordings.
+Unexpected discoveries are welcome without a focus.
+
+## Inbox and publication lifecycle
+- Store one lead per `inbox/leads/<stable-id>.yml`; never put leads in public Jekyll collections.
+- Valid statuses: `new`, `triage`, `researching`, `blocked`, `ready`, `published`, `rejected`.
+- Keep original URLs and submitted notes. Published leads record catalogue number and public URL. Rejected leads retain a reason.
+- Research drafts remain in `scripts/research/`; they are not public entries.
+- Automation may validate, classify and prepare research, but must never bypass human exact-playback verification, eligibility, rights, consent or ethics gates. Do not auto-publish inbox leads.
+
+## Full editorial posts
+Where evidence supports them, recording entries may add `editorial_type`, `refuses`, `focus` (list of radar IDs), `research_status` (`verified`, `provisional`, `unresolved`), `image_alt`, `image_caption`, `image_creator`, `image_source`, `image_license`, `listening_notes` and `related` (recording slugs). Do not fabricate missing details or pad articles. Keep the existing image string format until all templates and automation are migrated. Contextual images must be captioned as contextual.
