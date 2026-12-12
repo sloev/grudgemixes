@@ -1,3 +1,11 @@
+## Session 247 — deposited Kin-dza-dza 2340-2400s film-mix excerpt
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2340-2400s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2340-2400s.flac | 15FswY-AcWnI97KBK9Zg2UA21qFZGYENb | 1386657 | 60.000000 | fe6d16f63d7ca03e6b9d10ea60eea288 | session 247; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2340-2400 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+
+Updated 2026-12-12 session 247. Prior mappings below.
+
 ## Session 245 — deposited Kin-dza-dza 2280-2340s film-mix excerpt + Lead Belly The Gallis Pole (Musicraft 1939 restored)
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
