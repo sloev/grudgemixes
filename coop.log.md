@@ -1,3 +1,39 @@
+## 2026-12-12 — Grok — session 248 — deposited Kin-dza-dza 2400-2460s film-mix excerpt + Lead Belly John Hardy (IA transfer)
+
+### Task claimed
+Primary focus: continue sequential Kin-dza-dza film-mix excerpts into sovietfilm Drive; parallel pre-2000 outsider/grievance recordings from lawful IA sources. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Full IA download of AUtZOl_QxvY.mp4 (737MB, MD5 177503d27e0e2303aa6178188e7d55e3) succeeded.
+- Extracted SF-KinDzaDza_Kancheli_film_mix_excerpt_2400-2460s.flac via ffmpeg (ss 2400, t 60, flac s16 44100 stereo).
+  - Local size: 1748140 bytes; duration: 60.000000s; MD5: 5bef9630283016f0a87cdcd4d2140cb0
+  - Object type: film mix / compilation excerpt (Kancheli score with dialogue from 1986 film Кин-дза-дза! / Kin-dza-dza!)
+  - Source: https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 / Mosfilm upload)
+- **Deposited and verified** into sovietfilm Drive folder (1_l7vocHbIfgW0vkzuaNJGFUNSMRIszGQ).
+  - Drive file ID: 14pyjya1i1MlB9KyRyr7STwnkc_3XyxqD
+  - Link: https://drive.google.com/file/d/14pyjya1i1MlB9KyRyr7STwnkc_3XyxqD/view
+  - Format: FLAC (16-bit, 44.1 kHz stereo); size: 1748140 bytes; duration: 60.000000s
+- **Deposited and verified** GM-US_LeadBelly_JohnHardy_Asch_or_IA_1940s.flac into grudgemixes Drive folder (1W5kjNo0ygmb-rA6NJF2v5QwMT2Iy58iY).
+  - Drive file ID: 1AG72qtxvgzVlxYWLqsI19jOjI8ap08wF
+  - Link: https://drive.google.com/file/d/1AG72qtxvgzVlxYWLqsI19jOjI8ap08wF/view
+  - Source: https://archive.org/download/78_bad-man-john-hardy_lead-belly_gbia8002336/06%20-%20BAD%20MAN%20-%20John%20Hardy%20-%20LEAD%20BELLY.flac (IA 78rpm archival transfer, bad man / murder ballad)
+  - Object type: 78rpm archival transfer / public-domain archival upload
+  - Format: FLAC; size: 94159386 bytes; duration: 262.624073s; MD5: 35e5c34cf08d2eec7a07298f2a7109fd
+- Updated TRACK_MAPPING.md in parent Drive folder.
+- No new free lawful isolated Kancheli/Zatsepin full-track routes identified. Paid remain OWNER APPROVAL / STREAM ONLY.
+- insanemusic remains 404.
+
+### Metrics
+- New candidate entries added: 0
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 2 (Kin-dza-dza 2400-2460s to sovietfilm; Lead Belly John Hardy to grudgemixes)
+- Blockers: none this session
+
+### Handoff
+Next sequential Kin-dza-dza film-mix: 2460-2520s. Continue IA outsider/prison/murder-ballad items (e.g. other Lead Belly or Lomax prison recordings). Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-12 — Grok — session 247 — deposited Kin-dza-dza 2340-2400s film-mix excerpt
 
 ### Task claimed
