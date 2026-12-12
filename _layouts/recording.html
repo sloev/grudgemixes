@@ -28,12 +28,18 @@ layout: default
   {% if page.images and page.images.size > 0 %}
     {% assign image_parts = page.images[0] | split: " | " %}
     {% assign image_src = image_parts[0] %}
-    {% if image_src contains "http://" or image_src contains "https://" %}
-      {% assign image_href = image_src %}
-    {% else %}
-      {% assign image_href = '/' | append: image_src | relative_url %}
-    {% endif %}
+    {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
     <figure class="entry-image"><img src="{{ image_href }}" alt="{{ page.image_alt | default: image_parts[1] | default: page.title | escape }}"><figcaption>{{ page.image_caption | default: image_parts[1] | escape }}</figcaption></figure>
+  {% else %}
+    <figure class="entry-image entry-artwork" role="img" aria-label="Editorial artwork for {{ page.title | escape }}">
+      <svg viewBox="0 0 1200 620" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="1200" height="620" fill="#d52f2f"/><path d="M0 500 L1200 170 L1200 620 L0 620Z" fill="#000"/>
+        <text x="54" y="92" fill="#000" font-family="monospace" font-size="26" letter-spacing="8">A CATALOG OF REFUSAL / NO. {{ catalogue_number }}</text>
+        <text x="54" y="300" fill="#000" font-family="Georgia,serif" font-size="76" font-weight="bold">{{ page.title | truncate: 42 | escape }}</text>
+        <text x="54" y="560" fill="#fff" font-family="monospace" font-size="24" letter-spacing="5">EDITORIAL ARTWORK — NOT A HISTORICAL IMAGE</text>
+      </svg>
+      <figcaption>Editorial artwork — not a historical photograph. A relevant sourced image may be added when one is available.</figcaption>
+    </figure>
   {% endif %}
   {% if page.focus and page.focus.size > 0 %}<p class="post-focus">Editorial focus: {% for focus_id in page.focus %}{% assign focus_item = site.data.editorial_radar.focuses | where: "id", focus_id | first %}{% if focus_item %}<a href="{{ '/focuses/' | relative_url }}#{{ focus_item.id }}">{{ focus_item.title | escape }}</a>{% else %}{{ focus_id | escape }}{% endif %}{% endfor %}</p>{% endif %}
   <div class="prose">{{ content }}</div>

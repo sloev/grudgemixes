@@ -9,7 +9,16 @@ permalink: /mixtapes/
   {% for post in mixtapes %}
     {% assign catalogue_number = post.name | split: "-" | first %}
     <article class="catalogue-row mixtape-row">
-      <div class="mixtape-mark" aria-hidden="true">SF<br>{{ catalogue_number }}</div>
+      {% if post.images and post.images.size > 0 %}
+        {% assign image_parts = post.images[0] | split: " | " %}
+        {% assign image_src = image_parts[0] %}
+        {% if image_src contains "http://" or image_src contains "https://" %}{% assign image_href = image_src %}{% else %}{% assign image_href = '/' | append: image_src | relative_url %}{% endif %}
+        <a class="row-image" href="{{ post.url | relative_url }}" aria-label="Open {{ post.title | escape }}"><img src="{{ image_href }}" alt="{{ post.image_alt | default: image_parts[1] | default: post.title | escape }}" loading="lazy"></a>
+      {% else %}
+        <a class="row-image row-artwork" href="{{ post.url | relative_url }}" aria-label="Open {{ post.title | escape }}">
+          <svg viewBox="0 0 1200 360" role="img" aria-label="Editorial artwork, not a historical image"><rect width="1200" height="360" fill="#d52f2f"/><path d="M0 280 L1200 70 L1200 360 L0 360Z" fill="#000"/><text x="28" y="58" fill="#000" font-family="monospace" font-size="20" letter-spacing="5">A CATALOG OF REFUSAL / NO. {{ catalogue_number }}</text><text x="28" y="210" fill="#000" font-family="Georgia,serif" font-size="58" font-weight="bold">{{ post.title | truncate: 38 | escape }}</text><text x="28" y="330" fill="#fff" font-family="monospace" font-size="14" letter-spacing="3">EDITORIAL ARTWORK</text></svg>
+        </a>
+      {% endif %}
       <div class="row-content">
         <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
         {% if post.description %}<p class="row-summary">{{ post.description | escape }}</p>{% endif %}
