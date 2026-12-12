@@ -17,7 +17,13 @@ permalink: /focuses/
         {% if focus.questions %}<h3>Questions we're asking</h3><ul>{% for question in focus.questions %}<li>{{ question | escape }}</li>{% endfor %}</ul>{% endif %}
         {% if focus.cautions %}<p class="focus-caution"><strong>Research caution:</strong> {{ focus.cautions | escape }}</p>{% endif %}
         {% assign matching_posts = site.recordings | where_exp: "post", "post.focus contains focus.id" %}
-        {% if matching_posts.size > 0 %}<h3>In the catalogue</h3><ul>{% for post in matching_posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul>{% endif %}
+        {% assign matching_mixtapes = site.mixtapes | where_exp: "post", "post.focus contains focus.id" %}
+        {% if matching_posts.size > 0 or matching_mixtapes.size > 0 %}
+          <h3>In the catalogue</h3><ul>
+            {% for post in matching_posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span>— recording</span></li>{% endfor %}
+            {% for post in matching_mixtapes %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span>— mixtape</span></li>{% endfor %}
+          </ul>
+        {% endif %}
       </article>
     {% endfor %}
   </div>
