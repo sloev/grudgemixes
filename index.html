@@ -52,6 +52,7 @@ title: Recordings
   <a href="{{ '/focuses/' | relative_url }}">See what we're looking for →</a>
 </section>
 <div class="filter-bar" id="filter-panel" data-filter-bar hidden>
+  <label class="catalogue-search"><span>Search the catalogue</span><input type="search" data-search placeholder="Artist, title, place, instrument…"></label>
   <label><span>Medium</span><select data-filter="medium"><option value="">All media</option></select></label>
   <label><span>Decade</span><select data-filter="decade"><option value="">All decades</option></select></label>
   <label><span>Country</span><select data-filter="country"><option value="">All places</option></select></label>
@@ -79,6 +80,8 @@ title: Recordings
   var selects = Array.prototype.slice.call(bar.querySelectorAll("select[data-filter]"));
   var sortSelect = bar.querySelector("[data-sort]");
   var count = bar.querySelector("[data-filter-count]");
+  var searchInput = bar.querySelector("[data-search]");
+  if (searchInput) searchInput.addEventListener("input", apply);
   if (toggle) toggle.addEventListener("click", function () {
     var open = toggle.getAttribute("aria-expanded") === "true";
     toggle.setAttribute("aria-expanded", String(!open));
@@ -130,8 +133,9 @@ title: Recordings
     var active = {};
     selects.forEach(function (select) { active[select.getAttribute("data-filter")] = select.value; });
     var visible = 0;
+    var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
     rows.forEach(function (row) {
-      var match = true;
+      var match = !query || (row.getAttribute("data-search") || "").indexOf(query) !== -1;
       if (active.medium && row.getAttribute("data-medium") !== active.medium) match = false;
       if (active.country && row.getAttribute("data-country") !== active.country) match = false;
       if (active.tag && (row.getAttribute("data-tags") || "").split("|").indexOf(active.tag) === -1) match = false;
@@ -147,6 +151,7 @@ title: Recordings
   if (sortSelect) sortSelect.addEventListener("change", sortRows);
   bar.querySelector("[data-clear-filters]").addEventListener("click", function () {
     selects.forEach(function (select) { select.value = ""; });
+    if (searchInput) searchInput.value = "";
     apply();
   });
   sortRows();
