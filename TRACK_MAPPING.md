@@ -1,3 +1,12 @@
+## Session 248 — deposited Kin-dza-dza 2400-2460s film-mix excerpt + Lead Belly John Hardy (IA Asch/GBIA transfer)
+
+| Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
+|-------|--------------------|-------------------|----------------|----------|--------------|--------------|-----|-------|
+| Film mix excerpt 2400-2460s | Giya Kancheli / Кин-дза-дза! (1986) | film mix excerpt, IA full download + ffmpeg | SF-KinDzaDza_Kancheli_film_mix_excerpt_2400-2460s.flac | 14pyjya1i1MlB9KyRyr7STwnkc_3XyxqD | 1748140 | 60.000000 | 5bef9630283016f0a87cdcd4d2140cb0 | session 248; source https://archive.org/details/youtube-AUtZOl_QxvY (AUtZOl_QxvY.mp4 seconds 2400-2460 via local full download + ffmpeg; film ~7972s); object type: film mix / compilation excerpt; 16-bit 44.1 kHz stereo FLAC; deposited to sovietfilm Drive |
+| John Hardy | Lead Belly | IA archival transfer from 78rpm (Asch or related sessions, ~1940s) | GM-US_LeadBelly_JohnHardy_Asch_or_IA_1940s.flac | 1AG72qtxvgzVlxYWLqsI19jOjI8ap08wF | 94159386 | 262.624073 | 35e5c34cf08d2eec7a07298f2a7109fd | session 248; source https://archive.org/download/78_bad-man-john-hardy_lead-belly_gbia8002336/06%20-%20BAD%20MAN%20-%20John%20Hardy%20-%20LEAD%20BELLY.flac ; object type: 78rpm archival transfer / public-domain archival upload; deposited to grudgemixes Drive |
+
+Updated 2026-12-12 session 248. Prior mappings below.
+
 ## Session 247 — deposited Kin-dza-dza 2340-2400s film-mix excerpt
 
 | Title | Performer/Composer | Recording details | Drive filename | Drive ID | Size (bytes) | Duration (s) | MD5 | Notes |
