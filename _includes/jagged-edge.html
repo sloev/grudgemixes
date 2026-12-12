@@ -31,8 +31,12 @@
   }
   function applyWave() {
     document.querySelectorAll('.single-entry').forEach(function (entry) {
-      var seed = entry.getAttribute('data-number') || entry.querySelector('.catalogue-number')?.textContent || entry.querySelector('h1')?.textContent || 'entry';
-      entry.style.clipPath = makeWavePath(seed);
+      var seed = entry.getAttribute('data-number');
+      var label = entry.querySelector('.catalogue-number');
+      var heading = entry.querySelector('h1');
+      if (!seed && label) seed = label.textContent;
+      if (!seed && heading) seed = heading.textContent;
+      entry.style.clipPath = makeWavePath(seed || 'entry');
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyWave);
