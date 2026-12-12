@@ -21,8 +21,9 @@
       <img src="{{ image_href }}" alt="{{ include.post.image_alt | default: image_parts[1] | default: include.post.title | escape }}" loading="lazy">
     </a>
   {% else %}
+    {% assign placeholder_path = '/media/placeholders/' | append: include.post.name | append: '.svg' | relative_url %}
     <a class="row-image row-artwork" href="{{ include.post.url | relative_url }}" aria-label="Open {{ include.post.title | escape }}">
-      <svg viewBox="0 0 1200 675" role="img" aria-label="Abstract red and black editorial artwork"><rect width="1200" height="675" fill="#d52f2f"/><circle cx="850" cy="330" r="245" fill="#050505"/><circle cx="850" cy="330" r="175" fill="#d52f2f"/><circle cx="850" cy="330" r="92" fill="#050505"/><path d="M0 520 L540 0 L700 0 L180 675 L0 675Z" fill="#050505"/></svg>
+      <img src="{{ placeholder_path }}" alt="Generated editorial cover for {{ include.post.title | escape }} — not a historical image" loading="lazy">
     </a>
   {% endif %}
   <div class="row-content">
