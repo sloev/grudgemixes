@@ -113,7 +113,7 @@ def cover(slug, title):
     if rand()<.45:
         sw,sh=w*.22,h*.085
         stamp=f'<g transform="translate({w*.64:.1f} {h*.12:.1f}) rotate({rand()*16-8:.1f})"><rect width="{sw:.1f}" height="{sh:.1f}" fill="none" stroke="{accent}" stroke-width="3"/><text x="{sw/2:.1f}" y="{sh*.68:.1f}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="{sh*.52:.1f}" letter-spacing="{sh*.06:.1f}" fill="{accent}">REFUSED</text></g>'
-    return f\'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(title)} — item №{number}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(title)} — item №{number}">
 <defs><filter id="{ident}g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="{seed%97}"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7"/></filter><clipPath id="{ident}v"><rect width="{w}" height="{h-tear:.1f}"/></clipPath></defs>
 <rect width="{w}" height="{h}" fill="{bg}"/><g clip-path="url(#{ident}v)">{art}</g>{stamp}
 <rect width="{w}" height="{h}" filter="url(#{ident}g)" opacity=".12"/>
@@ -121,7 +121,7 @@ def cover(slug, title):
 <text x="{tx:.1f}" y="{ty:.1f}" font-family="Arial,sans-serif" font-weight="700" font-size="{fs:.1f}" letter-spacing="{fs*.01:.1f}" fill="{accent}">{tspans}</text>
 <text x="{tx:.1f}" y="{h-tear-h*.39:.1f}" font-family="monospace" font-size="{h*.033:.1f}" fill="{faded}">A CATALOG OF REFUSAL — ITEM №{number}</text>
 <polygon points="{jagged(rand,w,tear)}" transform="translate(0 {h-tear:.1f})" fill="{reveal}"/>
-</svg>\'''
+</svg>'''
 
 def frontmatter(path):
     raw=path.read_text(encoding="utf-8")
