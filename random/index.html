@@ -1,0 +1,40 @@
+---
+layout: default
+title: Surprise me
+permalink: /random/
+---
+{% include header.html %}
+<section class="editorial-page random-page">
+  <p class="editorial-eyebrow">Refuse your own taste</p>
+  <h1>Surprise me.</h1>
+  <p>Pick a recording or mixtape from the public catalogue. No algorithmic taste profile, no recommendations based on what you already like.</p>
+  <button class="random-pick" type="button" data-random-pick>Give me something unexpected ↗</button>
+  <p class="random-result" data-random-result aria-live="polite"></p>
+</section>
+{% assign random_recordings = site.recordings %}
+{% assign random_mixtapes = site.mixtapes %}
+{% assign random_items = random_recordings | concat: random_mixtapes %}
+<script>
+(function () {
+  var items = [
+    {% for item in random_items %}
+      { "title": {{ item.title | jsonify }}, "url": {{ item.url | relative_url | jsonify }}, "kind": {% if item.tracks %}"mixtape"{% else %}"recording"{% endif %} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ];
+  var button = document.querySelector("[data-random-pick]");
+  var result = document.querySelector("[data-random-result]");
+  if (!button || !items.length) {
+    if (button) { button.disabled = true; button.textContent = "The public catalogue is empty"; }
+    return;
+  }
+  button.addEventListener("click", function () {
+    var item = items[Math.floor(Math.random() * items.length)];
+    result.textContent = item.kind.toUpperCase() + " — " + item.title;
+    var link = document.createElement("a");
+    link.href = item.url;
+    link.textContent = "Open this entry";
+    result.appendChild(document.createTextNode(" · "));
+    result.appendChild(link);
+  });
+})();
+</script>

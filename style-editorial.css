@@ -22,3 +22,9 @@
 .entry-artwork { background:#d52f2f; }
 .entry-artwork svg { display:block; width:100%; height:auto; }
 .entry-artwork figcaption { font: .72rem/1.4 monospace; letter-spacing:.04em; }
+
+.catalogue-search { grid-column:1/-1; }
+.catalogue-search input { display:block; width:100%; min-height:2.7rem; padding:.55rem .7rem; border:1px solid #000; border-radius:0; background:#fff; color:#000; font:inherit; }
+.random-pick { padding:.85rem 1rem; border:1px solid #000; border-radius:0; background:#d52f2f; color:#000; font:700 1rem/1.2 monospace; cursor:pointer; }
+.random-pick:hover,.random-pick:focus-visible { outline:2px solid #000; outline-offset:3px; }
+.random-result { min-height:2rem; font:700 .9rem/1.5 monospace; }
