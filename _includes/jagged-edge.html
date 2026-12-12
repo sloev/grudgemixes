@@ -34,9 +34,9 @@
       var seed = row.getAttribute('data-number') || row.getAttribute('data-title') || String(i);
       row.style.clipPath = makeWavePath(seed);
     });
-    document.querySelectorAll('.single-entry [data-jagged-image]').forEach(function (img) {
-      var seed = img.getAttribute('data-number') || 'entry';
-      img.style.clipPath = makeWavePath(seed);
+    document.querySelectorAll('.single-entry .entry-image[data-jagged-image]').forEach(function (frame) {
+      var seed = frame.getAttribute('data-number') || 'entry';
+      frame.style.clipPath = makeWavePath(seed);
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyWaves);
