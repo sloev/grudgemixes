@@ -204,3 +204,6 @@ button,input,select { font:inherit; }
 .entry-kicker .catalogue-number { font-weight:900; }
 .entry-image { margin:.25rem 0 1.25rem; }
 .entry-image img { max-height:72vh; }
+
+/* Red backing makes the shared torn top edge visible around article images. */
+.entry-image-frame { display:flex; justify-content:center; background:var(--red); }
