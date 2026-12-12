@@ -16,7 +16,7 @@ permalink: /mixtapes/
         <a class="row-image" href="{{ post.url | relative_url }}" aria-label="Open {{ post.title | escape }}"><img src="{{ image_href }}" alt="{{ post.image_alt | default: image_parts[1] | default: post.title | escape }}" loading="lazy"></a>
       {% else %}
         <a class="row-image row-artwork" href="{{ post.url | relative_url }}" aria-label="Open {{ post.title | escape }}">
-          <svg viewBox="0 0 1200 360" role="img" aria-label="Editorial artwork, not a historical image"><rect width="1200" height="360" fill="#d52f2f"/><path d="M0 280 L1200 70 L1200 360 L0 360Z" fill="#000"/><text x="28" y="58" fill="#000" font-family="monospace" font-size="20" letter-spacing="5">A CATALOG OF REFUSAL / NO. {{ catalogue_number }}</text><text x="28" y="210" fill="#000" font-family="Georgia,serif" font-size="58" font-weight="bold">{{ post.title | truncate: 38 | escape }}</text><text x="28" y="330" fill="#fff" font-family="monospace" font-size="14" letter-spacing="3">EDITORIAL ARTWORK</text></svg>
+          <svg viewBox="0 0 1200 675" role="img" aria-label="Abstract red and black editorial artwork"><rect width="1200" height="675" fill="#d52f2f"/><circle cx="850" cy="330" r="245" fill="#050505"/><circle cx="850" cy="330" r="175" fill="#d52f2f"/><circle cx="850" cy="330" r="92" fill="#050505"/><path d="M0 520 L540 0 L700 0 L180 675 L0 675Z" fill="#050505"/></svg>
         </a>
       {% endif %}
       <div class="row-content">
