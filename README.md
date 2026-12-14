@@ -8,6 +8,8 @@ A music blog about recordings and mixtapes: named collections of recordings that
 
 GitHub Pages builds this site with its built-in Jekyll builder from the root of the `main` branch. There is no custom site generator and no Actions deployment workflow.
 
+The public address is https://supernihil.party/sites/refusal/ (hence `url` and `baseurl` in `_config.yml`): the supernihil.party worker serves that path by fetching from this repo's GitHub Pages site, so pushing to `main` is still all it takes to publish. Visitors to the old sloev.github.io/grudgemixes address are redirected there. Every internal link must go through `relative_url` / `absolute_url`.
+
 GitHub Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/(root)`.
 
 - `_config.yml` configures Jekyll collections.
@@ -20,7 +22,7 @@ GitHub Settings → Pages → Build and deployment → Deploy from a branch → 
 
 All collection documents are rendered. The `draft` field is editorial metadata and does not hide a document from Jekyll output. The catalogue number—not the publication date—is the visible post identifier; dates remain descriptive metadata.
 
-Site: https://sloev.github.io/grudgemixes/ · Feed: https://sloev.github.io/grudgemixes/feed.xml
+Site: https://supernihil.party/sites/refusal/ · Feed: https://supernihil.party/sites/refusal/feed.xml
 
 ## Editorial rules
 
@@ -48,9 +50,9 @@ The GitHub Actions audit reports withheld entries and checks the public set. Its
 
 ## Editorial radar and research intake
 - [Editorial radar](EDITORIAL_RADAR.md) describes the subjects the project actively seeks.
-- `_data/editorial_radar.yml` is the structured counterpart used by the public [Focuses](https://sloev.github.io/grudgemixes/focuses/) index.
+- `_data/editorial_radar.yml` is the structured counterpart used by the public [Focuses](https://supernihil.party/sites/refusal/focuses/) index.
 - [Research inbox](inbox/README.md) explains how to submit and process leads. Put one YAML file per lead in `inbox/leads/`; inbox material is excluded from the public site.
-- [About and methodology](https://sloev.github.io/grudgemixes/about/) explains the project's scope, research standards, ethics and image policy.
+- [About and methodology](https://supernihil.party/sites/refusal/about/) explains the project's scope, research standards, ethics and image policy.
 - Research notes in `scripts/research/` remain working drafts until they pass the public catalogue gates.
 
 The exact masthead, black-on-red full-width treatment and jagged top edge on every individual post are intentional, non-negotiable parts of the site's identity.
