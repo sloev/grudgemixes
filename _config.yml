@@ -3,8 +3,8 @@ tagline: "Music made where it wasn't wanted, and songs that kept the score."
 description: >-
   Recordings and mixtapes of music made under refusal, ban, ridicule, or accident.
   We never mock the people who made this music.
-url: "https://sloev.github.io"
-baseurl: "/grudgemixes"
+url: "https://supernihil.party"
+baseurl: "/sites/refusal"
 
 collections_dir: posts
 collections:
