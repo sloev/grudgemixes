@@ -1,3 +1,33 @@
+## 2026-12-15 — Grok — session 251 — deposited remaining Parchman Farm prison songs (Whoa Buck, Prettiest Train, Old Dollar Mamie)
+
+### Task claimed
+Primary focus: find and deposit additional early archival audio tracks related to existing candidates or new leads (revenge, spite, grievance, outsider/institutional/prison/work-song music). Upload to parent Google Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO). Update TRACK_MAPPING.md. Append to coop.log.md. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and verified the three remaining Parchman Farm (Mississippi State Penitentiary) prison work songs from IA negroprisonsongs (Harry Oster 1947 field recordings, public domain), completing the set:
+  - GM-US_Parchman_WhoaBuck_Oster_1947.flac (source: WhoaBuck.flac); size 17116130 bytes; duration 207.297687s; MD5 df2c522fd5ec30f914cd24963afb4af5
+  - GM-US_Parchman_PrettiestTrain_Oster_1947.flac (source: PrettiestTrain.flac); size 17204857 bytes; duration 226.246621s; MD5 1b96f3daa90ce653898e5f8bc06e5129
+  - GM-US_Parchman_OldDollarMamie_Oster_1947.flac (source: OldDollarMamie.flac); size 16011713 bytes; duration 234.286531s; MD5 3d46840989cdbce706c06af4b7caf644
+- **Deposited and verified** all three FLACs into parent Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
+  - Whoa Buck Drive ID: 1rnnbrfKi5udkUFssKgfXTiAwWr0wzXjA
+  - Prettiest Train Drive ID: 1aqSDbhSPHjDYZ_8qE8lPQZAnuewoZTcU
+  - Old Dollar Mamie Drive ID: 1N0iZzpyMZjSSazmeAhrSRWHIfcDvZZoZ
+- Updated/created TRACK_MAPPING.md in parent Drive folder (new file ID 1wHbP-gHdW2FrlUbBW_QIiBphVfk-zW8v) linking Drive filenames to project IDs (GM-US).
+- Object types: field recordings / prison work songs / public domain.
+- insanemusic remains 404.
+- No Kin-dza-dza excerpt this session (completed Oster Parchman set).
+
+### Metrics
+- New candidate entries added: 0 (archive deposits only)
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 4 (3 audio + 1 TRACK_MAPPING.md)
+- Blockers: none this session
+
+### Handoff
+Continue IA outsider/prison/murder-ballad/work-song items (additional Lead Belly from same or other IA items; more Lomax prison recordings; other pre-2000 grievance sources). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-14 — Grok — session 250 — deposited additional Parchman Farm prison songs (Old Alabama, Black Women, Jumpin' Judy) + Lead Belly Julie Ann Johnson
 
 ### Task claimed
