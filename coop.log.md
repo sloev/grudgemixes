@@ -1,3 +1,35 @@
+## 2026-12-16 — Grok — session 252 — deposited John Lomax 1933 Southern prison recordings (Rattler, Midnight Special, Black Betty, Long Gone)
+
+### Task claimed
+Primary focus: find and deposit additional early archival audio tracks related to existing candidates or new leads (revenge, spite, grievance, outsider/institutional/prison/work-song music). Upload to parent Google Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO). Update TRACK_MAPPING.md. Append to coop.log.md. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and verified four John A. Lomax 1933 Southern prison field recordings from the IA Jail House Bound set (jillem-full-archive_2, public domain archival transfers of aluminum disc recordings):
+  - GM-US_Lomax_Rattler_ClearRockPlatt_1933.flac (source: 1 - rattler.flac); size 2756290 bytes; duration 63.866667s; MD5 5cc6648e06f97a80a64b4774148e50d3
+  - GM-US_Lomax_MidnightSpecial_ErnestWilliams_1933.flac (source: 3 - the midnight special.flac); size 4773172 bytes; duration 105.400000s; MD5 c0ea6a1e6e6aef96618e146ce11aea42
+  - GM-US_Lomax_BlackBetty_1933.flac (source: 7 - black betty.flac); size 3820749 bytes; duration 88.040000s; MD5 e64418d07d5029d9fb2f38800bc37b3c
+  - GM-US_Lomax_LongGone_LightninWashington_1933.flac (source: 9 - long gone.flac); size 11245811 bytes; duration 269.160000s; MD5 967e34ac643bd40f4a4f916dc51838a7
+- **Deposited and verified** all four FLACs into parent Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
+  - Rattler Drive ID: 1zXMoGFXPmhDQhTp9ZzTGNTmXJeaZoZi_
+  - Midnight Special Drive ID: 1VwgTeCpIDX0xi7_H-EIY-pGIyBqitlUI
+  - Black Betty Drive ID: 1hEh8r7P_lw9UDW1dMi6vvB6vLKh95JeN
+  - Long Gone Drive ID: 1jmEfxtEbuJzZGtFUDBkw-kP5bA8VXWOH
+- Updated/created TRACK_MAPPING.md in parent Drive folder (new file ID 1zgDF_Ejz-gbv6BFYT7ts1Su_SeBnlSLu) linking Drive filenames to project IDs (GM-US).
+- Object types: field recordings / prison work songs / public domain.
+- insanemusic remains 404.
+- No Kin-dza-dza excerpt this session (expanded early Lomax prison coverage).
+
+### Metrics
+- New candidate entries added: 0 (archive deposits only)
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 5 (4 audio + 1 TRACK_MAPPING.md)
+- Blockers: none this session
+
+### Handoff
+Continue IA outsider/prison/murder-ballad/work-song items (additional tracks from Jail House Bound set; more Lead Belly from gbia 78 items; other pre-2000 grievance sources; Lomax Angola or other prison collections). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-15 — Grok — session 251 — deposited remaining Parchman Farm prison songs (Whoa Buck, Prettiest Train, Old Dollar Mamie)
 
 ### Task claimed
