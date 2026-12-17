@@ -1,3 +1,33 @@
+## 2026-12-17 — Grok — session 253 — deposited additional John Lomax 1933 Southern prison recordings (That's All Right Honey, Ain't No More Cane, Long John)
+
+### Task claimed
+Primary focus: find and deposit additional early archival audio tracks related to existing candidates or new leads (revenge, spite, grievance, outsider/institutional/prison/work-song music). Upload to parent Google Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO). Update TRACK_MAPPING.md. Append to coop.log.md. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and verified three additional John A. Lomax 1933 Southern prison field recordings from the IA Jail House Bound set (jillem-full-archive_2, public domain archival transfers of aluminum disc recordings):
+  - GM-US_Lomax_ThatsAllRightHoney_ClearRockPlatt_1933.flac (source: 2 - that's all right, honey.flac); size 12451004 bytes; duration 267.960000s; MD5 e079972dc08423d4a79e55bc7e4eb2c9
+  - GM-US_Lomax_AintNoMoreCane_ErnestWilliams_1933.flac (source: 4 - ain't no more cane on the brazos.flac); size 4414507 bytes; duration 109.013333s; MD5 59c8e8a72899b1deb93d91f6a5e2066c
+  - GM-US_Lomax_LongJohn_LightninWashington_1933.flac (source: 10 - long john.flac); size 8623128 bytes; duration 184.520000s; MD5 e4d51e57587032549608f1c2635f13b6
+- **Deposited and verified** all three FLACs into parent Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
+  - That's All Right Honey Drive ID: 1kQshb9J2kPQ3Xzh0vBmYEKXamGAY5NfW
+  - Ain't No More Cane Drive ID: 10sFrMUSgocvNQMFmEqinJX1Nu8_CdNcI
+  - Long John Drive ID: 1cMTFlCODVyh8Fx4vtWgccnDom3wcqnHj
+- Updated/created TRACK_MAPPING.md in parent Drive folder (new file ID 1sJbbasZdLwfg_TdmFzD-_DFek4WIshkl) linking Drive filenames to project IDs (GM-US).
+- Object types: field recordings / prison work songs / public domain.
+- insanemusic remains 404.
+- No Kin-dza-dza excerpt this session (expanded early Lomax prison coverage).
+
+### Metrics
+- New candidate entries added: 0 (archive deposits only)
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 4 (3 audio + 1 TRACK_MAPPING.md)
+- Blockers: none this session
+
+### Handoff
+Continue IA outsider/prison/murder-ballad/work-song items (additional tracks from Jail House Bound set; more Lead Belly from gbia 78 items; other pre-2000 grievance sources; Lomax Angola or other prison collections). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-16 — Grok — session 252 — deposited John Lomax 1933 Southern prison recordings (Rattler, Midnight Special, Black Betty, Long Gone)
 
 ### Task claimed
