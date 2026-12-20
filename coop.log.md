@@ -1,3 +1,35 @@
+## 2026-12-20 — Grok — session 256 — deposited additional John Lomax 1933 Southern prison recordings (Jumpin' Judy, Levee Camp Holler, Track Lining Song, Steel Laying Holler)
+
+### Task claimed
+Primary focus: find and deposit additional early archival audio tracks related to existing candidates or new leads (revenge, spite, grievance, outsider/institutional/prison/work-song music). Upload to parent Google Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO). Update TRACK_MAPPING.md. Append to coop.log.md. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
+
+### Result
+- Downloaded and verified four additional John A. Lomax 1933 Southern prison field recordings from the IA Jail House Bound set (jillem-full-archive_2, public domain archival transfers of aluminum disc recordings):
+  - GM-US_Lomax_JumpinJudy_1933.flac (source: 17 - jumpin' judy.flac); size 7185907 bytes; duration 167.613333s; MD5 6daed5ebe9497d2e6850c7863b33a31f
+  - GM-US_Lomax_LeveeCampHoller_JohnGibson_1933.flac (source: 21 - levee camp holler.flac); size 4852602 bytes; duration 108.760000s; MD5 a16b59dbd092d790ef0da95494add020
+  - GM-US_Lomax_TrackLiningSong_JohnGibson_1933.flac (source: 22 - track lining song.flac); size 4064797 bytes; duration 85.506667s; MD5 48df1b72f7ecd12bba24c6a27deea413
+  - GM-US_Lomax_SteelLayingHoller_RochelleHarris_1933.flac (source: 23 - steel laying holler.flac); size 6954740 bytes; duration 144.746667s; MD5 759cc8f39a5aaf131436c1fe28cd3744
+- **Deposited and verified** all four FLACs into parent Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
+  - Jumpin' Judy Drive ID: 1fGUSZz2wtnViTyHt2OhBbyhCpXD1twAo
+  - Levee Camp Holler Drive ID: 17fBJppyeAcfEKpaE2JoJbE1izi7Q2BfV
+  - Track Lining Song Drive ID: 1PzYxIEf91tnUigolxggegNiFrptdfE7L
+  - Steel Laying Holler Drive ID: 10Bqj8vP2entgx6L7EX0DBrMi2GNscuY9
+- Updated/created TRACK_MAPPING.md in parent Drive folder (new file ID 1KHZ09Ua0jGeBFrwUoXFlqZKTGhMiC9RL) linking Drive filenames to project IDs (GM-US).
+- Object types: field recordings / prison work songs / hollers / public domain.
+- insanemusic remains 404.
+- No Kin-dza-dza excerpt this session (expanded early Lomax prison coverage).
+
+### Metrics
+- New candidate entries added: 0 (archive deposits only)
+- Entries now READY FOR DRIVE: 0
+- Files uploaded and verified in Drive this session: 5 (4 audio + 1 TRACK_MAPPING.md)
+- Blockers: none this session
+
+### Handoff
+Continue IA outsider/prison/murder-ballad/work-song items (additional tracks from Jail House Bound set like remaining versions of John Henry / Jumpin' Judy / Sit Down Servant / other Tennessee or Mississippi items; more Lead Belly from gbia 78 items or Angola sessions; other pre-2000 grievance sources; Lomax Angola or other prison collections). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
+
+[Full prior log preserved below from previous sessions.]
+
 ## 2026-12-19 — Grok — session 255 — deposited additional John Lomax 1933 Southern prison recordings (John Henry, Rosie, Alabama Bound)
 
 ### Task claimed
