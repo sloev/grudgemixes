@@ -4,7 +4,6 @@ posts/_mixtapes/005-kept-by-accident.md
 posts/_mixtapes/006-made-anyway.md
 posts/_mixtapes/008-the-collective-account.md
 posts/_mixtapes/010-the-inherited-account.md
-posts/_mixtapes/011-the-public-answer.md
 posts/_mixtapes/013-unwanted.md
 posts/_recordings/021-anders-enevig-tapes-dansk-folkemindesamling-incl-agnes-sambleben.md
 posts/_recordings/031-bentley-ball-jesse-james-1919.md
