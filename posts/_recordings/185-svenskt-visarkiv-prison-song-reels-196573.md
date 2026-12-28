@@ -20,6 +20,8 @@ urls:
   - "https://carkiv.musikverk.se/www/epublikationer/MFSV_51_Det_stora_inspelningsprojektet.pdf"
 focus:
   - "music-under-confinement"
+images:
+  - "media/185-svenskt-visarkiv-prison-song-reels-196573.png | Musik på kåken - Svenskt visarkiv; source: https://svensktvisarkiv.se/musik-pa-kaken/"
 ---
 
 **Where and when:** Swedish prisons including Hall, Norrköping and Hinseberg; Date(s): 1965–73 (Hinseberg 1973 or 1975, unresolved); Medium: Reel-to-reel
