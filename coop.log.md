@@ -1,23 +1,23 @@
-## 2026-12-29 — Grok — session 265 — deposited Lead Belly Ella Speed + Take This Hammer (Capitol 1944) + Rock Island Line (gbia) + Oster Angola See How They Done My Lord
+## 2026-12-30 — Grok — session 266 — deposited Lead Belly Ol' Riley (gbia) + Black Betty (Musicraft 1939) + Oster Angola Be With Me Jesus + I Take Jesus
 
 ### Task claimed
 Primary focus: find and deposit additional early archival audio tracks related to existing candidates or new leads (revenge, spite, grievance, outsider/institutional/prison/work-song music). Upload to parent Google Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO). Update TRACK_MAPPING.md. Append to coop.log.md. sovietfilm GitHub is legacy redirect; all new work in grudgemixes. insanemusic remains 404. Work on main only.
 
 ### Result
-- Downloaded and verified four relevant archival tracks from Internet Archive (Lead Belly Capitol 1944 sessions needle-drop; Disc/gbia 78 transfer; Harry Oster Angola field recording):
-  - GM-US_LeadBelly_EllaSpeed_Capitol_1944.flac; size 16929505 bytes; duration 169.850979s; MD5 db35ddab9ec625fe0908cbdd96b5b8f2
-  - GM-US_LeadBelly_TakeThisHammer_Capitol_1944.flac; size 17684518 bytes; duration 178.176083s; MD5 5b5be2329b9813f51fab32edf99e3d14
-  - GM-US_LeadBelly_RockIslandLine_gbia0554428a.flac; size 57114765 bytes; duration 137.173406s; MD5 58cabe91a2f5d93f655e395b8b4a5d24
-  - GM-US_Oster_SeeHowTheyDoneMyLord_Angola.mp3; size 4274176 bytes; duration 178.021083s; MD5 6808e516442c59dabcbbf6a6287ab87c
+- Downloaded and verified four relevant archival tracks from Internet Archive (Lead Belly gbia 78 transfer; Musicraft 1939 restored; Harry Oster Angola field recordings):
+  - GM-US_LeadBelly_OlRiley_gbia0554428b.flac; size 67012063 bytes; duration 162.496073s; MD5 a020c35c0d3acd065b2b68609cae0655
+  - GM-US_LeadBelly_BlackBetty_Musicraft_1939.flac; size 68963533 bytes; duration 184.197000s; MD5 c0250a2e93a1a864ff3eca858b75d7ba
+  - GM-US_Oster_BeWithMeJesus_Angola.mp3; size 3463680 bytes; duration 150.360816s; MD5 2eb9cab5d9b647e4b730a04d2e33fbf0
+  - GM-US_Oster_ITakeJesus_Angola.mp3; size 2589696 bytes; duration 115.696327s; MD5 5f922b9456984aa070186c1645ffe222
 - **Deposited and verified** all four into parent Drive folder (1cOwvMN1k_bLznh-1K8bCHzRQPAJjnGRO).
-  - Ella Speed Drive ID: 1BdCjOxmDjBwbuJhKoGGrIDqyMNay2eRT
-  - Take This Hammer Drive ID: 1kNs7xxGx4VbiV-qdN-zzQynknKyqnpki
-  - Rock Island Line Drive ID: 1OuXi5a6zmJ-0zuknD3lfYvD7lMTS3VFx
-  - See How They Done My Lord Drive ID: 1vQoMjhg6QzGiu3HsVTmOWwaxkCbu8Zm-
-- Updated TRACK_MAPPING.md in parent Drive folder (new file ID 1J18L1UqUYv13z_lib8TeEcKcdJ-T6Uyk) linking Drive filenames to project IDs (GM-US).
-- Object types: commercial recording / murder ballad / prison work song / field recording / public domain archival.
+  - Ol' Riley Drive ID: 1ypOn528Unv4AxoJiB8Cz1YrIpYS4paaA
+  - Black Betty Drive ID: 1Wx_ovO7JVo7MJGDM-eQ9HqoJQV57-UPA
+  - Be With Me Jesus Drive ID: 1u1SM_T6heUMbZ3vV4yuLGOytA3OqnpBi
+  - I Take Jesus Drive ID: 1kWmbUXTW1OcIFdOiRCjhL1M2I2PPRuyt
+- Updated TRACK_MAPPING.md in parent Drive folder (new file ID 1xpMtRqKG2c_pNcp2eklukPiyNltWC6vY) linking Drive filenames to project IDs (GM-US).
+- Object types: 78rpm archival transfer / restored commercial recording / field recording / prison work song / spiritual / public domain archival.
 - insanemusic remains 404.
-- Completed full negroprisonsongs set previously; expanded Lead Belly prison/work-song and Angola coverage.
+- Expanded Lead Belly prison/work-song coverage (Ol' Riley, Black Betty) and additional Angola spirituals.
 - No Kin-dza-dza excerpt this session.
 
 ### Metrics
@@ -27,7 +27,7 @@ Primary focus: find and deposit additional early archival audio tracks related t
 - Blockers: none this session
 
 ### Handoff
-Continue IA outsider/prison/murder-ballad/work-song items (additional Lead Belly gbia 78s such as Black Betty, Ol' Riley, Haul Away Joe; more Oster/Angola or Lomax Parchman field recordings; other confinement or grievance collections). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
+Continue IA outsider/prison/murder-ballad/work-song items (additional Lead Belly gbia 78s such as Haul Away Joe; more Oster/Angola or Lomax Parchman field recordings; other confinement or grievance collections). Next sequential Kin-dza-dza film-mix remains 2460-2520s if prioritizing sovietfilm. Prefer original mix / supervised reconstruction for sovietfilm when available. Canonical workspace remains grudgemixes. Private research archive.
 
 [Full prior log preserved below from previous sessions.]
 
